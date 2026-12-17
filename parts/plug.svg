@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 340" fill="none">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#a0c2ff" opacity=".15"/></pattern>
+<path id="rib" d="M-21 0q-8 6 0 12h42q8-6 0-12Z" fill="#293f59"/>
+<path id="thread" d="M-23 0l46-5v5l-46 5Z" fill="#344b65"/></defs>
+<circle cx="170" cy="170" r="146" fill="url(#grid)" stroke="#536b85"/>
+<circle cx="170" cy="170" r="118" stroke="#7893af" stroke-dasharray="1 7" stroke-width="7"/>
+<g transform="translate(170 170) rotate(35)" stroke="#d3e6fd" stroke-width="1.6" stroke-linejoin="round">
+<path d="M0-165V165M-142 0H142" stroke="#7294b4" stroke-dasharray="9 5"/>
+<path d="M-11-111v-7q7-6 0-12v-10q11-6 22 0v10q-7 6 0 12v7M-19-48v30h38v-30" fill="#476381"/>
+<use href="#rib" y="-111"/><use href="#rib" y="-99"/><use href="#rib" y="-87"/><use href="#rib" y="-75"/><use href="#rib" y="-63"/>
+<path d="M-21-19h42l9 8v28h-60v-28Z" fill="#3f5c77"/>
+<path d="M-30-10h60M-15-10v27m30 0v-27M-24 17v10h48V17"/>
+<path d="M-33 27h66v10h-66zM-25 38h50v66h-50z" fill="#1c2d44"/>
+<use href="#thread" y="47"/><use href="#thread" y="56"/><use href="#thread" y="65"/><use href="#thread" y="74"/><use href="#thread" y="83"/><use href="#thread" y="92"/>
+<path stroke="#ffad61" stroke-width="4" d="M-21 105v14q0 9 9 9H5M0 105v14"/>
+<path stroke="#ffad61" d="M-17-33h34M-17-28h34M35 32h55m-4-4 4 4-4 4M-27-82h-63l5-5m-5 5 5 5"/>
+</g></svg>

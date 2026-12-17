@@ -1,0 +1,4 @@
+#metrics {position:fixed;bottom:12px;left:12px;z-index:1000;max-width:min(420px,calc(100% - 24px));padding:16px;background:white;color:var(--text);box-shadow:0 4px 22px #131c2933;border:1px solid var(--line);border-radius:16px;font-size:14px;line-height:1.6}
+#metrics a {text-decoration:underline;color:var(--blue)}
+#metrics button {margin:10px 6px 0 0;padding:8px 14px;background:white;border:1px solid var(--blue);border-radius:24px;color:var(--blue);font:inherit;cursor:pointer}
+#metrics-settings {font:inherit;color:inherit;background:none;border:0;text-decoration:underline;cursor:pointer}

@@ -1,0 +1,61 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:#182435;background:#f5f7fb;font:16px/1.7 "Yu Gothic UI","Hiragino Sans",system-ui,sans-serif}
+a{color:#1657ae;text-underline-offset:4px}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+.wrap{width:min(1040px,91%);margin:auto}
+header,.hero{background:#131c29;color:white}
+header .wrap,.brand,.bar,.app,footer,.quick{display:flex;align-items:center;gap:16px}
+header .wrap{height:66px;font-size:14px;border-bottom:1px solid #ffffff20}
+header a,.orange,.hero a{color:white;text-decoration:none}
+.brand{margin-right:auto;font-weight:800;font-size:20px;gap:9px}
+.brand img{border-radius:8px}
+.orange{display:inline-block;background:#bc4900;border-radius:28px;font-size:14px;font-weight:700;padding:10px 18px;white-space:nowrap}
+.orange:hover{background:#a53c00}
+.hero{background:linear-gradient(115deg,#131c29,#243953);padding:32px 0}
+.finder{padding:44px 0 32px;position:relative;isolation:isolate;overflow:hidden}
+.finder:after{content:"";position:absolute;inset:0 max(1%,(100% - 1080px)/2) 0 auto;width:32%;background:url(plug.svg) center/contain no-repeat;z-index:-1}
+.eyebrow,li small{font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#ffa45c}
+h1,h2,p,dl,dd{margin:0}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.35;margin:10px 0}
+h1 span{color:#ffb471}
+.hero p,.hero a{color:#d4dfee}
+.finder .wrap>*{max-width:68%}
+.query{display:block;position:relative;margin:24px 0 10px}
+.query:before{content:"";position:absolute;top:19px;left:20px;border:2px solid #475d75;border-radius:50%;width:13px;height:13px}
+.query:after{content:"";position:absolute;top:36px;left:33px;background:#475d75;width:10px;height:2px;transform:rotate(45deg)}
+input,select{background:white;border:1px solid #ccd5df;border-radius:12px;padding:9px 12px;color:#192637}
+input{width:100%;height:58px;padding-left:54px}
+.quick{font-size:14px;gap:12px;color:#cbd9ea;flex-wrap:wrap}
+.quick button,#empty button{border:0;padding:3px 0;background:none;text-decoration:underline;text-underline-offset:4px}
+.results,.spec{padding:32px 0 42px}
+.bar,.app{justify-content:space-between;flex-wrap:wrap}
+h2{font-size:22px}
+#count{color:#1657ae;font-size:16px}
+#filters{display:flex;gap:8px;font-size:14px}
+.results p,.spec p,.app p,footer,.sources{font-size:14px;color:#52647b;margin-top:10px}
+ul{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+li a,article,.app{display:block;border-radius:16px;border:1px solid #dce3ec;background:white;padding:22px;text-decoration:none;color:inherit;position:relative}
+li a{height:100%;padding-right:38px}
+li a:hover{border-color:#2263b8;box-shadow:0 6px 20px #18325812}
+li a:after{content:"";position:absolute;top:30px;right:24px;border-top:2px solid #2263b8;border-right:2px solid #2263b8;width:9px;height:9px;transform:rotate(45deg)}
+li small{color:#1558b2}
+li strong{display:block;font-size:20px;margin:3px 0}
+li span{display:block;color:#52647b;font-size:14px;overflow-wrap:anywhere}
+li em{display:inline-block;font-size:13px;font-style:normal;background:#edf3fc;color:#205696;border-radius:6px;padding:3px 10px;margin-top:14px}
+.spec{max-width:800px}
+.spec label{font-weight:bold;margin-right:14px}
+.spec select{max-width:100%}
+article{margin:18px auto;scroll-margin-top:12px}
+article small{font-size:14px;color:#52647b}
+dl{margin:12px 0}
+dl div{border-top:1px solid #e6ebf2;padding:12px 0;display:grid;grid-template-columns:35% auto}
+dd{font-weight:700;font-size:18px;color:#164985}
+.app{display:flex;background:#e4eefc;padding:28px}
+.app div{flex:1 1 360px}
+footer.wrap{padding:26px 0 44px;flex-wrap:wrap}
+#empty{padding:45px 0;text-align:center}
+:focus-visible{outline:3px solid #ff9547;outline-offset:3px}
+@media(max-width:850px){ul{grid-template-columns:1fr 1fr}.finder .wrap>*{max-width:100%}.finder:after{opacity:.13}.finder{padding:26px 0}.hero p{font-size:14px}}
+@media(max-width:600px){ul{grid-template-columns:1fr}header .wrap>a:nth-child(2){display:none}.orange{padding:10px 12px;font-size:13px}.quick{font-size:13px;gap:9px}dl div{display:block}dt{font-size:14px}.spec label{display:block;margin-bottom:6px}.app{padding:18px}h2{font-size:19px}.bar{gap:10px}li a{padding:16px 36px 16px 18px}.results,.spec{padding:22px 0}.finder:after{display:none}}
