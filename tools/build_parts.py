@@ -1,5 +1,8 @@
 """fitments.csv を更新後、python tools/build_parts.py で静的ページを再生成。"""
 import csv
+import os
+import shutil
+import sys
 from urllib.parse import urlencode
 import re
 from collections import defaultdict
@@ -9,6 +12,27 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://karubo32.github.io/motoria/'
 home = (ROOT / 'index.html').read_text(encoding='utf8')
+pages = sys.argv[1:] == ['--pages']
+output = ROOT
+if pages:
+    # Cloudflare Pages の本番ホストを指定。プレビュー固有のURLを正規URLにしない。
+    host = os.environ['PAGES_HOST']
+    if not re.fullmatch(r'[a-z0-9][a-z0-9-]*[.]pages[.]dev', host):
+        raise ValueError('PAGES_HOST must be a production pages.dev hostname')
+    output = ROOT / 'dist'
+    if output.exists() and any(output.iterdir()):
+        raise ValueError('Build in a clean checkout or move dist aside first')
+    output.mkdir(exist_ok=True)
+    home = home.replace(BASE, f'https://{host}/').replace('/motoria/', '/')
+    BASE = f'https://{host}/'
+    (output / 'index.html').write_text(home, encoding='utf8')
+    for asset in ['metrics.css', 'parts/parts.css', 'parts/parts.js']:
+        (output / asset).parent.mkdir(exist_ok=True)
+        shutil.copyfile(ROOT / asset, output / asset)
+    shutil.copytree(ROOT / 'img', output / 'img')
+    (output / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n', encoding='utf8')
+    (output / '404.html').write_text('<!doctype html><html lang="ja"><meta charset="utf-8"><title>404 | Motoria</title><h1>ページが見つかりません</h1><a href="/">Motoria トップへ</a></html>', encoding='utf8')
+
 consent = home[home.index('<aside id="metrics"'):home.index('</body>')]
 models = defaultdict(list)
 with (ROOT / 'tools/fitments.csv').open(encoding='utf8') as f:
@@ -25,7 +49,7 @@ with (ROOT / 'tools/fitments.csv').open(encoding='utf8') as f:
         models[slug].append({k: escape(v) for k, v in row.items()})
 
 def write(path, content):
-    dest = ROOT / path
+    dest = output / path
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(content, encoding='utf8', newline='\n')
 
@@ -74,7 +98,7 @@ TYPES = {'battery':'バッテリー', 'oil_filter':'オイルフィルター', '
          'front':'タイヤ', 'plug':'プラグ'}
 DAYTONA = 'https://www.daytona.co.jp/files/pv/9/webcatalog/'
 # 公式サイトの媒体登録を確認した後にのみ有効化する。
-TAG = 'motoria-22'
+TAG = 'motoria-22' if not pages or os.getenv('AMAZON_REGISTERED_HOST') == host else ''
 
 def shopping_links(fields):
     if not TAG:
