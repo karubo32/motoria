@@ -1,86 +1,153 @@
-slug,make,name,alias,year,code,front,rear,plug,source,page
-rebel250,Honda,レブル250,Rebel250,2020,2BK-MC49,130/90-16M/C 67H,150/80-16M/C 71H,SIMR8A9,https://global.honda/jp/news/2020/2200130-rebel.html,
-rebel250,Honda,レブル250,Rebel250,2022,8BK-MC49,130/90-16M/C 67H,150/80-16M/C 71H,SIMR8A9,https://global.honda/jp/news/2022/2221014-rebel.html,
-rebel250,Honda,レブル250,Rebel250,2025,8BK-MC49,130/90-16M/C（67H）,150/80-16M/C（71H）,SIMR8A9,https://global.honda/jp/news/2025/2250117-rebel.html,
-pcx,Honda,PCX,PCX125,2022,2BJ-JK05,110/70-14M/C 50P,130/70-13M/C 63P,LMAR8L-9,https://global.honda/jp/news/2022/2220609-pcx.html,
-pcx,Honda,PCX,PCX125,2023,8BJ-JK05,110/70-14M/C 50P,130/70-13M/C 63P,LMAR8L-9,https://global.honda/jp/news/2023/2230112-pcx.html,
-pcx,Honda,PCX,PCX125,2025,8BJ-JK05,110/70-14M/C 50P,130/70-13M/C 63P,LMAR8L-9,https://global.honda/jp/news/2025/2250116-pcx.html,
-ct125,Honda,CT125・ハンターカブ,HunterCub,2020,2BJ-JA55,80/90-17M/C 44P,80/90-17M/C 44P,CPR6EA-9,https://global.honda/jp/news/2020/2200320-ct125.html,
-ct125,Honda,CT125・ハンターカブ,HunterCub,2021,2BJ-JA55,80/90-17M/C 44P,80/90-17M/C 44P,CPR6EA-9,https://global.honda/jp/news/2021/2211019-ct125.html,
-ct125,Honda,CT125・ハンターカブ,HunterCub,2022,8BJ-JA65,80/90-17M/C 44P,80/90-17M/C 50P,CPR7EA-9S,https://global.honda/jp/news/2022/2221007-ct125.html,
-ct125,Honda,CT125・ハンターカブ,HunterCub,2023,8BJ-JA65,80/90-17M/C 44P,80/90-17M/C 50P,CPR7EA-9S,https://global.honda/jp/news/2023/2231109-ct125.html,
-ct125,Honda,CT125・ハンターカブ,HunterCub,2024,8BJ-JA65,80/90-17M/C 44P,80/90-17M/C 50P,CPR7EA-9S,https://global.honda/jp/news/2024/2241010-ct125.html,
-ct125,Honda,CT125・ハンターカブ,HunterCub,2026,8BJ-JA65,80/90-17M/C 44P,80/90-17M/C 50P,CPR7EA-9S,https://global.honda/jp/news/2026/2260130-ct125.html,
-gb350,Honda,GB350,ジービー350,2021,2BL-NC59,100/90-19M/C 57H,130/70-18M/C 63H,MR6K-9,https://global.honda/jp/news/2021/2210330-gb350.html,
-gb350,Honda,GB350,ジービー350,2025,8BL-NC59,100/90-19M/C 57H,130/70-18M/C 63H,MR6K-9,https://global.honda/jp/news/2025/2250627-gb350.html,
-gb350s,Honda,GB350 S,ジービー350S,2021,2BL-NC59,100/90-19M/C 57H,150/70R17M/C 69H,-,https://global.honda/jp/news/2021/2210330-gb350.html,
-gb350s,Honda,GB350 S,ジービー350S,2025,8BL-NC59,100/90-19M/C 57H,150/70R17M/C 69H,-,https://global.honda/jp/news/2025/2250627-gb350.html,
-monkey125,Honda,モンキー125,Monkey125,2021,8BJ-JB03,120/80-12 65J,130/80-12 69J,CPR7EA-9S,https://global.honda/jp/news/2021/2210916-monkey125.html,
-monkey125,Honda,モンキー125,Monkey125,2023,8BJ-JB03,120/80-12 65J,130/80-12 69J,CPR7EA-9S,https://global.honda/jp/news/2023/2230828-monkey125.html,
-monkey125,Honda,モンキー125,Monkey125,2024,8BJ-JB05,120/80-12 65J,130/80-12 69J,CPR7EA-9S,https://global.honda/jp/news/2024/2240627-monkey125.html,
-monkey125,Honda,モンキー125,Monkey125,2026,8BJ-JB05,120/80-12 65J,130/80-12 69J,CPR7EA-9S,https://global.honda/jp/news/2026/2260130-monkey125.html,
-cbr250rr,Honda,CBR250RR,シービーアール250RR,2021,2BK-MC51,110/70R17M/C 54H,140/70R17M/C 66H,SILMAR9C9,https://global.honda/jp/news/2021/2211220-cbr250rr.html,
-cbr250rr,Honda,CBR250RR,シービーアール250RR,2023,8BK-MC51,110/70R17M/C 54H,140/70R17M/C 66H,SILMAR9C9,https://global.honda/jp/news/2023/2230113-cbr250rr.html,
-cbr250rr,Honda,CBR250RR,シービーアール250RR,2025,8BK-MC51,110/70R17M/C 54H,140/70R17M/C 66H,SILMAR9C9,https://global.honda/jp/news/2025/2250228-cbr250rr.html,
-dax125,Honda,ダックス125,Dax125,2022,8BJ-JB04,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2022/2220324-dax125.html,
-dax125,Honda,ダックス125,Dax125,2023,8BJ-JB04,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2023/2231109-dax125.html,
-dax125,Honda,ダックス125,Dax125,2024,8BJ-JB06,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2024/2240523-dax125.html,
-dax125,Honda,ダックス125,Dax125,2026,8BJ-JB06,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2026/2260130-dax125.html,
-crosscub110,Honda,クロスカブ110,CrossCub110,2022,8BJ-JA60,80/90-17M/C 44P,80/90-17M/C 44P,CPR8EA-9S,https://global.honda/jp/news/2022/2220328-supercub110.html,
-crosscub110,Honda,クロスカブ110,CrossCub110,2023,8BJ-JA60,80/90-17M/C 44P,80/90-17M/C 44P,CPR8EA-9S,https://global.honda/jp/news/2023/2231109-supercub110.html,
-crosscub110,Honda,クロスカブ110,CrossCub110,2025,8BJ-JA60,80/90-17M/C 44P,80/90-17M/C 44P,CPR8EA-9S,https://global.honda/jp/news/2025/2251016-cub110.html,
-supercub110,Honda,スーパーカブ110,SuperCub110,2022,8BJ-JA59,70/90-17M/C 38P,80/90-17M/C 50P,CPR8EA-9S,https://global.honda/jp/news/2022/2220328-supercub110.html,
-supercub110,Honda,スーパーカブ110,SuperCub110,2023,8BJ-JA59,70/90-17M/C 38P,80/90-17M/C 50P,CPR8EA-9S,https://global.honda/jp/news/2023/2231109-supercub110.html,
-supercub110,Honda,スーパーカブ110,SuperCub110,2025,8BJ-JA59,70/90-17M/C 38P,80/90-17M/C 50P,CPR8EA-9S,https://global.honda/jp/news/2025/2251016-cub110.html,
-grom,Honda,グロム,Grom,2021,2BJ-JC92,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2021/2210309-grom.html,
-grom,Honda,グロム,Grom,2023,8BJ-JC92,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2023/2230316-grom.html,
-grom,Honda,グロム,Grom,2024,8BJ-JC92,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2024/2240215-grom.html,
-grom,Honda,グロム,Grom,2026,8BJ-JC92,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2026/2260515-grom.html,
-pcx160,Honda,PCX160,ピーシーエックス160,2022,2BK-KF47,110/70-14M/C 50P,130/70-13M/C 63P,LMAR8L-9,https://global.honda/jp/news/2022/2220609-pcx.html,
-pcx160,Honda,PCX160,ピーシーエックス160,2023,8BK-KF47,110/70-14M/C 50P,130/70-13M/C 63P,LMAR8L-9,https://global.honda/jp/news/2023/2230112-pcx.html,
-pcx160,Honda,PCX160,ピーシーエックス160,2025,8BK-KF47,110/70-14M/C 50P,130/70-13M/C 63P,LMAR8L-9,https://global.honda/jp/news/2025/2250116-pcx.html,
-ninja250,Kawasaki,Ninja 250,ニンジャ 250,2018,EX250P,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99921-0318-o6ex250pjf-jp-jp-b9ea8603b8993d3d3c8a498013182349/index.html,92
-ninja250,Kawasaki,Ninja 250,ニンジャ 250,2019,EX250P,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99921-0363-o6ex250pkf-jp-jp-c81c0742e0e65a1b55b1146fe358e680/index.html,92
-ninja250,Kawasaki,Ninja 250,ニンジャ 250,2020,EX250P,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99806-0017-o6ex250plf-jp-jp-4d066df96a18f52b1afd1f73ac3aa68a/index.html,92
-ninja250,Kawasaki,Ninja 250,ニンジャ 250,2021,EX250P,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99806-0080-o6ex250pmf-jp-jp-a05b90ef2615eeaf0b99e757e2ec0d8c/index.html,92
-ninja250,Kawasaki,Ninja 250,ニンジャ 250,2022,EX250P,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99806-0131-o6ex250pnf-jp-jp-d64a4145729c725bac06983ae1307be8/index.html,92
-ninja400,Kawasaki,Ninja 400,ニンジャ 400,2018,EX400G,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99921-0319-01-o6ex400gjf-jp-jp-ffa661aa94125439c3988679d484f771/index.html,93
-ninja400,Kawasaki,Ninja 400,ニンジャ 400,2019,EX400G,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99921-0347-o6ex400gkf-jp-jp-e91a273dfb09854ae66a18dac48efbe3/index.html,93
-ninja400,Kawasaki,Ninja 400,ニンジャ 400,2020,EX400G,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0015-o6ex400glf-jp-jp-f122eef46a9d31e894abf748ffe4e169/index.html,93
-ninja400,Kawasaki,Ninja 400,ニンジャ 400,2021,EX400G,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0078-o6ex400gmf-jp-jp-1ab404ef7d14f33e679d8bc652db2a7d/index.html,93
-ninja400,Kawasaki,Ninja 400,ニンジャ 400,2022,EX400G,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0129-o6ex400gnf-jp-jp-e5c86e757dcc7f39034979ab220abe65/index.html,92
-w800,Kawasaki,W800,W800,2019,EJ800B,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99921-0343-01-o6ej800bkf-jp-jp-d1a803ea03dae1b0360686aba2e25f9a/index.html,105
-w800,Kawasaki,W800,W800,2019,EJ800C,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99921-0343-01-o6ej800bkf-jp-jp-d1a803ea03dae1b0360686aba2e25f9a/index.html,105
-w800,Kawasaki,W800,W800,2020,EJ800B,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0040-o6ej800blf-jp-jp-2e241b87061dc5ed947694422f47fbdf/index.html,107
-w800,Kawasaki,W800,W800,2020,EJ800C,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0040-o6ej800blf-jp-jp-2e241b87061dc5ed947694422f47fbdf/index.html,107
-w800,Kawasaki,W800,W800,2020,EJ800D,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0041-o6ej800dlf-jp-jp-3e057a1b618bc5cc52fca1441114cff0/index.html,103
-w800,Kawasaki,W800,W800,2021,EJ800B,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0067-o6ej800bmf-jp-jp-672754b70c1d7fea47b5aecaf04794e8/index.html,112
-w800,Kawasaki,W800,W800,2021,EJ800C,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0067-o6ej800bmf-jp-jp-672754b70c1d7fea47b5aecaf04794e8/index.html,112
-w800,Kawasaki,W800,W800,2021,EJ800D,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0067-o6ej800bmf-jp-jp-672754b70c1d7fea47b5aecaf04794e8/index.html,112
-w800,Kawasaki,W800,W800,2022,EJ800E,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0123-o6ej800enf-jp-jp-8c4897c3a3cb95870efd47c92d0e383a/index.html,112
-w800,Kawasaki,W800,W800,2022,EJ800F,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0123-o6ej800enf-jp-jp-8c4897c3a3cb95870efd47c92d0e383a/index.html,112
-w800,Kawasaki,W800,W800,2022,EJ800G,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0123-o6ej800enf-jp-jp-8c4897c3a3cb95870efd47c92d0e383a/index.html,112
-z125pro,Kawasaki,Z125 PRO,ゼット125 PRO,2018,BR125H,,,CR6HSA,https://pws.ktivs.net/proxy/manual-files/99921-0328-01-o6br125hjf-jp-jp-ce33ff478460fbd682b33b79d1508213/index.html,79
-z125pro,Kawasaki,Z125 PRO,ゼット125 PRO,2019,BR125H,,,CR6HSA,https://pws.ktivs.net/proxy/manual-files/99921-0356-o6br125hkf-jp-jp-5e9720afa2532aca7efacb696af56309/index.html,79
-z125pro,Kawasaki,Z125 PRO,ゼット125 PRO,2020,BR125H,,,CR6HSA,https://pws.ktivs.net/proxy/manual-files/99806-0083-o6br125hlf-jp-jp-313af61c6430a32d4896807eafeacf80/index.html,79
-z125pro,Kawasaki,Z125 PRO,ゼット125 PRO,2021,BR125H,,,CR6HSA,https://pws.ktivs.net/proxy/manual-files/99806-0082-o6br125hmf-jp-jp-1e9640bc419317ad34c4a25c8b8d021f/index.html,79
-z250,Kawasaki,Z250,ゼット250,2019,ER250E,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99921-0345-o6er250ekf-jp-jp-b55afa400e9c7088a28038f145a79a6c/index.html,93
-z250,Kawasaki,Z250,ゼット250,2020,ER250E,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99806-0016-o6er250elf-jp-jp-676037ffc16276551be29bc7ce146ee4/index.html,93
-z250,Kawasaki,Z250,ゼット250,2021,ER250E,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99806-0079-o6er250emf-jp-jp-6a34c26ca1f404bf5e8de2edba1f8aef/index.html,93
-z250,Kawasaki,Z250,ゼット250,2022,ER250E,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99806-0130-o6er250enf-jp-jp-839c67c8a0e98532ea7e2b14fcbd549b/index.html,93
-z400,Kawasaki,Z400,ゼット400,2019,ER400D,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99921-0346-o6er400dkf-jp-jp-f755c123effb9d171bdc800efb1e3662/index.html,94
-z400,Kawasaki,Z400,ゼット400,2020,ER400D,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0014-o6er400dlf-jp-jp-c402473c032c09408b5bd375a5bdd441/index.html,94
-z400,Kawasaki,Z400,ゼット400,2021,ER400D,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0077-o6er400dmf-jp-jp-ec9eba4e14d97e7a99f8b7d2a873afdb/index.html,94
-z400,Kawasaki,Z400,ゼット400,2022,ER400D,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0128-o6er400dnf-jp-jp-33dcd5028f903be6d8fa4d91414bb9d0/index.html,93
-z650rs,Kawasaki,Z650RS,ゼット650RS,2022,ER650M,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0146-o6er650mnf-jp-jp-ebc7bb2685452c77d59832066367ee50/index.html,112
-z900rs,Kawasaki,Z900RS,ゼット900RS,2018,ZR900C,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99921-0323-02-o6zr900cjf-jp-jp-d79fe034a25d379892b19c4f09dd4fa5/index.html,120
-z900rs,Kawasaki,Z900RS,ゼット900RS,2018,ZR900E,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99921-0330-01-o6zr900ejf-jp-jp-3414ac0c1a7fb27de58e4e24a963925e/index.html,120
-z900rs,Kawasaki,Z900RS,ゼット900RS,2019,ZR900C,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99921-0368-o6zr900ckf-jp-jp-77a03eedc0e8a0accfd690fd3ba46c4b/index.html,125
-z900rs,Kawasaki,Z900RS,ゼット900RS,2019,ZR900E,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99921-0368-o6zr900ckf-jp-jp-77a03eedc0e8a0accfd690fd3ba46c4b/index.html,125
-z900rs,Kawasaki,Z900RS,ゼット900RS,2020,ZR900C,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0012-o6zr900clf-jp-jp-2ccd10c508a29be5144123f0ad855f61/index.html,127
-z900rs,Kawasaki,Z900RS,ゼット900RS,2020,ZR900E,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0012-o6zr900clf-jp-jp-2ccd10c508a29be5144123f0ad855f61/index.html,127
-z900rs,Kawasaki,Z900RS,ゼット900RS,2021,ZR900C,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0140-o6zr900cmf-jp-jp-e65af7d104f2a55a685002ff34cf92c2/index.html,127
-z900rs,Kawasaki,Z900RS,ゼット900RS,2021,ZR900E,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0140-o6zr900cmf-jp-jp-e65af7d104f2a55a685002ff34cf92c2/index.html,127
-z900rs,Kawasaki,Z900RS,ゼット900RS,2022,ZR900C,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0144-o6zr900cnf-jp-jp-9ee885158144332f4457d5e5a4967c26/index.html,123
-z900rs,Kawasaki,Z900RS,ゼット900RS,2022,ZR900E,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0119-o6zr900cnf-jp-jp-7730d8559f9b0c7096da14514f0bd90b/index.html,127
-z900rs,Kawasaki,Z900RS,ゼット900RS,2022,ZR900N,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0122-o6zr900nnf-jp-jp-374d72f5e276c64006c504d4dafd3f24/index.html,130
+slug,make,name,alias,year,code,front,rear,plug,source,page,battery,oil_filter,chain
+rebel250,Honda,レブル250,Rebel250,2020,2BK-MC49,130/90-16M/C 67H,150/80-16M/C 71H,SIMR8A9,https://global.honda/jp/news/2020/2200130-rebel.html,,DYTZ8V,67934,520-110
+rebel250,Honda,レブル250,Rebel250,2022,8BK-MC49,130/90-16M/C 67H,150/80-16M/C 71H,SIMR8A9,https://global.honda/jp/news/2022/2221014-rebel.html,,DYTZ8V,67934,520-110
+rebel250,Honda,レブル250,Rebel250,2025,8BK-MC49,130/90-16M/C（67H）,150/80-16M/C（71H）,SIMR8A9,https://global.honda/jp/news/2025/2250117-rebel.html,,DYTZ8V,67934,520-110
+pcx,Honda,PCX,PCX125,2022,2BJ-JK05,110/70-14M/C 50P,130/70-13M/C 63P,LMAR8L-9,https://global.honda/jp/news/2022/2220609-pcx.html,,DYTZ8V,,
+pcx,Honda,PCX,PCX125,2023,8BJ-JK05,110/70-14M/C 50P,130/70-13M/C 63P,LMAR8L-9,https://global.honda/jp/news/2023/2230112-pcx.html,,DYTZ8V,,
+pcx,Honda,PCX,PCX125,2025,8BJ-JK05,110/70-14M/C 50P,130/70-13M/C 63P,LMAR8L-9,https://global.honda/jp/news/2025/2250116-pcx.html,,DYTZ8V,,
+ct125,Honda,CT125・ハンターカブ,HunterCub,2020,2BJ-JA55,80/90-17M/C 44P,80/90-17M/C 44P,CPR6EA-9,https://global.honda/jp/news/2020/2200320-ct125.html,,DYTZ5S,,428-108
+ct125,Honda,CT125・ハンターカブ,HunterCub,2021,2BJ-JA55,80/90-17M/C 44P,80/90-17M/C 44P,CPR6EA-9,https://global.honda/jp/news/2021/2211019-ct125.html,,DYTZ5S,,428-108
+ct125,Honda,CT125・ハンターカブ,HunterCub,2022,8BJ-JA65,80/90-17M/C 44P,80/90-17M/C 50P,CPR7EA-9S,https://global.honda/jp/news/2022/2221007-ct125.html,,DYTZ5S,25124,428-108
+ct125,Honda,CT125・ハンターカブ,HunterCub,2023,8BJ-JA65,80/90-17M/C 44P,80/90-17M/C 50P,CPR7EA-9S,https://global.honda/jp/news/2023/2231109-ct125.html,,DYTZ5S,25124,428-108
+ct125,Honda,CT125・ハンターカブ,HunterCub,2024,8BJ-JA65,80/90-17M/C 44P,80/90-17M/C 50P,CPR7EA-9S,https://global.honda/jp/news/2024/2241010-ct125.html,,,,428-108
+ct125,Honda,CT125・ハンターカブ,HunterCub,2026,8BJ-JA65,80/90-17M/C 44P,80/90-17M/C 50P,CPR7EA-9S,https://global.honda/jp/news/2026/2260130-ct125.html,,,,428-108
+gb350,Honda,GB350,ジービー350,2021,2BL-NC59,100/90-19M/C 57H,130/70-18M/C 63H,MR6K-9,https://global.honda/jp/news/2021/2210330-gb350.html,,DYTZ7S,25124,520-104
+gb350,Honda,GB350,ジービー350,2025,8BL-NC59,100/90-19M/C 57H,130/70-18M/C 63H,MR6K-9,https://global.honda/jp/news/2025/2250627-gb350.html,,DYTZ7S,25124,
+gb350s,Honda,GB350 S,ジービー350S,2021,2BL-NC59,100/90-19M/C 57H,150/70R17M/C 69H,-,https://global.honda/jp/news/2021/2210330-gb350.html,,DYTZ7S,25124,520-104
+gb350s,Honda,GB350 S,ジービー350S,2025,8BL-NC59,100/90-19M/C 57H,150/70R17M/C 69H,-,https://global.honda/jp/news/2025/2250627-gb350.html,,DYTZ7S,25124,
+monkey125,Honda,モンキー125,Monkey125,2021,8BJ-JB03,120/80-12 65J,130/80-12 69J,CPR7EA-9S,https://global.honda/jp/news/2021/2210916-monkey125.html,,DYTZ5S,,420-98
+monkey125,Honda,モンキー125,Monkey125,2023,8BJ-JB03,120/80-12 65J,130/80-12 69J,CPR7EA-9S,https://global.honda/jp/news/2023/2230828-monkey125.html,,,,420-98
+monkey125,Honda,モンキー125,Monkey125,2024,8BJ-JB05,120/80-12 65J,130/80-12 69J,CPR7EA-9S,https://global.honda/jp/news/2024/2240627-monkey125.html,,DYTZ5S,25124,420-98
+monkey125,Honda,モンキー125,Monkey125,2026,8BJ-JB05,120/80-12 65J,130/80-12 69J,CPR7EA-9S,https://global.honda/jp/news/2026/2260130-monkey125.html,,,,420-98
+cbr250rr,Honda,CBR250RR,シービーアール250RR,2021,2BK-MC51,110/70R17M/C 54H,140/70R17M/C 66H,SILMAR9C9,https://global.honda/jp/news/2021/2211220-cbr250rr.html,,DYTZ7S,67926,520-112
+cbr250rr,Honda,CBR250RR,シービーアール250RR,2023,8BK-MC51,110/70R17M/C 54H,140/70R17M/C 66H,SILMAR9C9,https://global.honda/jp/news/2023/2230113-cbr250rr.html,,DYTZ7S,67926,520-112
+cbr250rr,Honda,CBR250RR,シービーアール250RR,2025,8BK-MC51,110/70R17M/C 54H,140/70R17M/C 66H,SILMAR9C9,https://global.honda/jp/news/2025/2250228-cbr250rr.html,,,,520-112
+dax125,Honda,ダックス125,Dax125,2022,8BJ-JB04,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2022/2220324-dax125.html,,,,
+dax125,Honda,ダックス125,Dax125,2023,8BJ-JB04,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2023/2231109-dax125.html,,DYTZ5S,,420-106
+dax125,Honda,ダックス125,Dax125,2024,8BJ-JB06,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2024/2240523-dax125.html,,,,420-106
+dax125,Honda,ダックス125,Dax125,2026,8BJ-JB06,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2026/2260130-dax125.html,,,,
+crosscub110,Honda,クロスカブ110,CrossCub110,2022,8BJ-JA60,80/90-17M/C 44P,80/90-17M/C 44P,CPR8EA-9S,https://global.honda/jp/news/2022/2220328-supercub110.html,,DYTZ4V,25124,428-102
+crosscub110,Honda,クロスカブ110,CrossCub110,2023,8BJ-JA60,80/90-17M/C 44P,80/90-17M/C 44P,CPR8EA-9S,https://global.honda/jp/news/2023/2231109-supercub110.html,,DYTZ4V,,428-102
+crosscub110,Honda,クロスカブ110,CrossCub110,2025,8BJ-JA60,80/90-17M/C 44P,80/90-17M/C 44P,CPR8EA-9S,https://global.honda/jp/news/2025/2251016-cub110.html,,,,428-102
+supercub110,Honda,スーパーカブ110,SuperCub110,2022,8BJ-JA59,70/90-17M/C 38P,80/90-17M/C 50P,CPR8EA-9S,https://global.honda/jp/news/2022/2220328-supercub110.html,,DYTZ4V,25124,428-100
+supercub110,Honda,スーパーカブ110,SuperCub110,2023,8BJ-JA59,70/90-17M/C 38P,80/90-17M/C 50P,CPR8EA-9S,https://global.honda/jp/news/2023/2231109-supercub110.html,,DYTZ4V,,428-100
+supercub110,Honda,スーパーカブ110,SuperCub110,2025,8BJ-JA59,70/90-17M/C 38P,80/90-17M/C 50P,CPR8EA-9S,https://global.honda/jp/news/2025/2251016-cub110.html,,,,428-100
+grom,Honda,グロム,Grom,2021,2BJ-JC92,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2021/2210309-grom.html,,DYTZ5S,25124,420-108
+grom,Honda,グロム,Grom,2023,8BJ-JC92,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2023/2230316-grom.html,,DYTZ5S,25124,420-108
+grom,Honda,グロム,Grom,2024,8BJ-JC92,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2024/2240215-grom.html,,DYTZ5S,25124,420-108
+grom,Honda,グロム,Grom,2026,8BJ-JC92,120/70-12 51L,130/70-12 56L,CPR7EA-9S,https://global.honda/jp/news/2026/2260515-grom.html,,,,
+pcx160,Honda,PCX160,ピーシーエックス160,2022,2BK-KF47,110/70-14M/C 50P,130/70-13M/C 63P,LMAR8L-9,https://global.honda/jp/news/2022/2220609-pcx.html,,DYTZ8V,,
+pcx160,Honda,PCX160,ピーシーエックス160,2023,8BK-KF47,110/70-14M/C 50P,130/70-13M/C 63P,LMAR8L-9,https://global.honda/jp/news/2023/2230112-pcx.html,,DYTZ8V,,
+pcx160,Honda,PCX160,ピーシーエックス160,2025,8BK-KF47,110/70-14M/C 50P,130/70-13M/C 63P,LMAR8L-9,https://global.honda/jp/news/2025/2250116-pcx.html,,,,
+ninja250,Kawasaki,Ninja 250,ニンジャ 250,2018,EX250P,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99921-0318-o6ex250pjf-jp-jp-b9ea8603b8993d3d3c8a498013182349/index.html,92,DYTX9-BS,67927,520-106
+ninja250,Kawasaki,Ninja 250,ニンジャ 250,2019,EX250P,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99921-0363-o6ex250pkf-jp-jp-c81c0742e0e65a1b55b1146fe358e680/index.html,92,DYTX9-BS,67927,520-106
+ninja250,Kawasaki,Ninja 250,ニンジャ 250,2020,EX250P,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99806-0017-o6ex250plf-jp-jp-4d066df96a18f52b1afd1f73ac3aa68a/index.html,92,DYTX9-BS,67927,520-106
+ninja250,Kawasaki,Ninja 250,ニンジャ 250,2021,EX250P,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99806-0080-o6ex250pmf-jp-jp-a05b90ef2615eeaf0b99e757e2ec0d8c/index.html,92,DYTX9-BS,67927,520-106
+ninja250,Kawasaki,Ninja 250,ニンジャ 250,2022,EX250P,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99806-0131-o6ex250pnf-jp-jp-d64a4145729c725bac06983ae1307be8/index.html,92,DYTX9-BS,67927,520-106
+ninja400,Kawasaki,Ninja 400,ニンジャ 400,2018,EX400G,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99921-0319-01-o6ex400gjf-jp-jp-ffa661aa94125439c3988679d484f771/index.html,93,,67927,520-106
+ninja400,Kawasaki,Ninja 400,ニンジャ 400,2019,EX400G,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99921-0347-o6ex400gkf-jp-jp-e91a273dfb09854ae66a18dac48efbe3/index.html,93,,67927,520-106
+ninja400,Kawasaki,Ninja 400,ニンジャ 400,2020,EX400G,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0015-o6ex400glf-jp-jp-f122eef46a9d31e894abf748ffe4e169/index.html,93,,67927,520-106
+ninja400,Kawasaki,Ninja 400,ニンジャ 400,2021,EX400G,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0078-o6ex400gmf-jp-jp-1ab404ef7d14f33e679d8bc652db2a7d/index.html,93,,67927,520-106
+ninja400,Kawasaki,Ninja 400,ニンジャ 400,2022,EX400G,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0129-o6ex400gnf-jp-jp-e5c86e757dcc7f39034979ab220abe65/index.html,92,,67927,520-106
+w800,Kawasaki,W800,W800,2019,EJ800B,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99921-0343-01-o6ej800bkf-jp-jp-d1a803ea03dae1b0360686aba2e25f9a/index.html,105,DYTX12-BS,67927,
+w800,Kawasaki,W800,W800,2019,EJ800C,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99921-0343-01-o6ej800bkf-jp-jp-d1a803ea03dae1b0360686aba2e25f9a/index.html,105,,67927,
+w800,Kawasaki,W800,W800,2020,EJ800B,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0040-o6ej800blf-jp-jp-2e241b87061dc5ed947694422f47fbdf/index.html,107,DYTX12-BS,67927,
+w800,Kawasaki,W800,W800,2020,EJ800C,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0040-o6ej800blf-jp-jp-2e241b87061dc5ed947694422f47fbdf/index.html,107,,67927,
+w800,Kawasaki,W800,W800,2020,EJ800D,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0041-o6ej800dlf-jp-jp-3e057a1b618bc5cc52fca1441114cff0/index.html,103,,67927,
+w800,Kawasaki,W800,W800,2021,EJ800B,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0067-o6ej800bmf-jp-jp-672754b70c1d7fea47b5aecaf04794e8/index.html,112,DYTX12-BS,67927,
+w800,Kawasaki,W800,W800,2021,EJ800C,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0067-o6ej800bmf-jp-jp-672754b70c1d7fea47b5aecaf04794e8/index.html,112,,67927,
+w800,Kawasaki,W800,W800,2021,EJ800D,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0067-o6ej800bmf-jp-jp-672754b70c1d7fea47b5aecaf04794e8/index.html,112,,67927,
+w800,Kawasaki,W800,W800,2022,EJ800E,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0123-o6ej800enf-jp-jp-8c4897c3a3cb95870efd47c92d0e383a/index.html,112,DYTX12-BS,67927,
+w800,Kawasaki,W800,W800,2022,EJ800F,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0123-o6ej800enf-jp-jp-8c4897c3a3cb95870efd47c92d0e383a/index.html,112,,67927,
+w800,Kawasaki,W800,W800,2022,EJ800G,,,CR8E,https://pws.ktivs.net/proxy/manual-files/99806-0123-o6ej800enf-jp-jp-8c4897c3a3cb95870efd47c92d0e383a/index.html,112,,67927,
+z125pro,Kawasaki,Z125 PRO,ゼット125 PRO,2018,BR125H,,,CR6HSA,https://pws.ktivs.net/proxy/manual-files/99921-0328-01-o6br125hjf-jp-jp-ce33ff478460fbd682b33b79d1508213/index.html,79,DYTX4L-BS,67934,420-100
+z125pro,Kawasaki,Z125 PRO,ゼット125 PRO,2019,BR125H,,,CR6HSA,https://pws.ktivs.net/proxy/manual-files/99921-0356-o6br125hkf-jp-jp-5e9720afa2532aca7efacb696af56309/index.html,79,DYTX4L-BS,67934,420-100
+z125pro,Kawasaki,Z125 PRO,ゼット125 PRO,2020,BR125H,,,CR6HSA,https://pws.ktivs.net/proxy/manual-files/99806-0083-o6br125hlf-jp-jp-313af61c6430a32d4896807eafeacf80/index.html,79,DYTX4L-BS,67934,420-100
+z125pro,Kawasaki,Z125 PRO,ゼット125 PRO,2021,BR125H,,,CR6HSA,https://pws.ktivs.net/proxy/manual-files/99806-0082-o6br125hmf-jp-jp-1e9640bc419317ad34c4a25c8b8d021f/index.html,79,DYTX4L-BS,67934,420-100
+z250,Kawasaki,Z250,ゼット250,2019,ER250E,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99921-0345-o6er250ekf-jp-jp-b55afa400e9c7088a28038f145a79a6c/index.html,93,,67927,520-106
+z250,Kawasaki,Z250,ゼット250,2020,ER250E,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99806-0016-o6er250elf-jp-jp-676037ffc16276551be29bc7ce146ee4/index.html,93,,67927,520-106
+z250,Kawasaki,Z250,ゼット250,2021,ER250E,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99806-0079-o6er250emf-jp-jp-6a34c26ca1f404bf5e8de2edba1f8aef/index.html,93,,67927,520-106
+z250,Kawasaki,Z250,ゼット250,2022,ER250E,,,SILMAR9B9,https://pws.ktivs.net/proxy/manual-files/99806-0130-o6er250enf-jp-jp-839c67c8a0e98532ea7e2b14fcbd549b/index.html,93,,67927,520-106
+z400,Kawasaki,Z400,ゼット400,2019,ER400D,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99921-0346-o6er400dkf-jp-jp-f755c123effb9d171bdc800efb1e3662/index.html,94,,67927,520-106
+z400,Kawasaki,Z400,ゼット400,2020,ER400D,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0014-o6er400dlf-jp-jp-c402473c032c09408b5bd375a5bdd441/index.html,94,,67927,520-106
+z400,Kawasaki,Z400,ゼット400,2021,ER400D,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0077-o6er400dmf-jp-jp-ec9eba4e14d97e7a99f8b7d2a873afdb/index.html,94,,67927,520-106
+z400,Kawasaki,Z400,ゼット400,2022,ER400D,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0128-o6er400dnf-jp-jp-33dcd5028f903be6d8fa4d91414bb9d0/index.html,93,,67927,520-106
+z650rs,Kawasaki,Z650RS,ゼット650RS,2022,ER650M,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0146-o6er650mnf-jp-jp-ebc7bb2685452c77d59832066367ee50/index.html,112,DYTZ10S,67927,520-114
+z900rs,Kawasaki,Z900RS,ゼット900RS,2018,ZR900C,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99921-0323-02-o6zr900cjf-jp-jp-d79fe034a25d379892b19c4f09dd4fa5/index.html,120,DYTX9-BS,67927,525-114
+z900rs,Kawasaki,Z900RS,ゼット900RS,2018,ZR900E,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99921-0330-01-o6zr900ejf-jp-jp-3414ac0c1a7fb27de58e4e24a963925e/index.html,120,,67927,525-114
+z900rs,Kawasaki,Z900RS,ゼット900RS,2019,ZR900C,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99921-0368-o6zr900ckf-jp-jp-77a03eedc0e8a0accfd690fd3ba46c4b/index.html,125,DYTX9-BS,67927,525-114
+z900rs,Kawasaki,Z900RS,ゼット900RS,2019,ZR900E,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99921-0368-o6zr900ckf-jp-jp-77a03eedc0e8a0accfd690fd3ba46c4b/index.html,125,,67927,525-114
+z900rs,Kawasaki,Z900RS,ゼット900RS,2020,ZR900C,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0012-o6zr900clf-jp-jp-2ccd10c508a29be5144123f0ad855f61/index.html,127,DYTX9-BS,67927,525-114
+z900rs,Kawasaki,Z900RS,ゼット900RS,2020,ZR900E,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0012-o6zr900clf-jp-jp-2ccd10c508a29be5144123f0ad855f61/index.html,127,,67927,525-114
+z900rs,Kawasaki,Z900RS,ゼット900RS,2021,ZR900C,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0140-o6zr900cmf-jp-jp-e65af7d104f2a55a685002ff34cf92c2/index.html,127,DYTX9-BS,67927,525-114
+z900rs,Kawasaki,Z900RS,ゼット900RS,2021,ZR900E,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0140-o6zr900cmf-jp-jp-e65af7d104f2a55a685002ff34cf92c2/index.html,127,,67927,525-114
+z900rs,Kawasaki,Z900RS,ゼット900RS,2022,ZR900C,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0144-o6zr900cnf-jp-jp-9ee885158144332f4457d5e5a4967c26/index.html,123,DYTX9-BS,67927,525-114
+z900rs,Kawasaki,Z900RS,ゼット900RS,2022,ZR900E,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0119-o6zr900cnf-jp-jp-7730d8559f9b0c7096da14514f0bd90b/index.html,127,,67927,525-114
+z900rs,Kawasaki,Z900RS,ゼット900RS,2022,ZR900N,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0122-o6zr900nnf-jp-jp-374d72f5e276c64006c504d4dafd3f24/index.html,130,,,525-114
+400x,Honda,400X,400X,2017,2BL-NC47,120/70ZR17M/C(58W),160/60ZR17M/C(69W),-,https://global.honda/jp/news/2017/2170406-400x.html,,DYTZ10S,67926,520-114
+400x,Honda,400X,400X,2018,2BL-NC47,120/70ZR17M/C（58W）,160/60ZR17M/C（69W）,-,https://global.honda/jp/news/2018/2180419-400x.html,,DYTZ10S,67926,520-114
+400x,Honda,400X,400X,2019,2BL-NC56,110/80R19M/C 59H,160/60R17M/C 69H,-,https://global.honda/jp/news/2019/2190129-400x.html,,DYTZ8V,67926,520-114
+400x,Honda,400X,400X,2020,2BL-NC56,110/80R19M/C 59H,160/60R17M/C 69H,-,https://global.honda/jp/news/2020/2200626-400x.html,,DYTZ8V,67926,520-114
+400x,Honda,400X,400X,2021,8BL-NC56,110/80R19M/C 59H,160/60R17M/C 69H,-,https://global.honda/jp/news/2021/2211203.html,,DYTZ8V,67926,520-114
+cbr400r,Honda,CBR400R,シービーアール400R,2021,8BL-NC56,120/70R17M/C 58W,160/60R17M/C 69W,-,https://global.honda/jp/news/2021/2211203.html,,DYTZ8V,67926,520-114
+cb250r,Honda,CB250R,シービー250R,2018,2BK-MC52,110/70R17M/C 54H,150/60R17M/C 66H,-,https://global.honda/jp/news/2018/2180308-cb250r.html,,DYTZ8V,67934,520-108
+cb250r,Honda,CB250R,シービー250R,2019,2BK-MC52,110/70 R17 M/C 54H,150/60 R17 M/C 66H,-,https://global.honda/jp/news/2019/2190311-cb250r.html,,DYTZ8V,67934,520-108
+cb250r,Honda,CB250R,シービー250R,2022,8BK-MC52,110/70 R17 M/C 54H,150/60 R17 M/C 66H,-,https://global.honda/jp/news/2022/2220609-cb250r.html,,DYTZ8V,67934,520-108
+cb650r,Honda,CB650R,シービー650R,2019,2BL-RH03,120/70ZR17M/C(58W),180/55ZR17M/C(73W),-,https://global.honda/jp/news/2019/2190121-cb650r.html,,DYTZ10S,67926,525-118
+cb650r,Honda,CB650R,シービー650R,2020,2BL-RH03,120/70ZR17M/C（58W）,180/55ZR17M/C（73W）,-,https://global.honda/jp/news/2020/2201211-cb650r.html,,DYTZ10S,67926,525-118
+cbr650r,Honda,CBR650R,シービーアール650R,2020,2BL-RH03,120/70ZR17M/C（58W）,180/55ZR17M/C（73W）,-,https://global.honda/jp/news/2020/2201211-cb650r.html,,DYTZ10S,67926,525-118
+cb650r,Honda,CB650R,シービー650R,2023,8BL-RH03,120/70ZR17M/C（58W）,180/55ZR17M/C（73W）,-,https://global.honda/jp/news/2023/2230113-cbr650r.html,,DYTZ10S,67926,525-118
+cbr650r,Honda,CBR650R,シービーアール650R,2023,8BL-RH03,120/70ZR17M/C（58W）,180/55ZR17M/C（73W）,-,https://global.honda/jp/news/2023/2230113-cbr650r.html,,DYTZ10S,67926,525-118
+cb650r,Honda,CB650R,シービー650R,2024,8BL-RH17,120/70ZR17M/C（58W）,180/55ZR17M/C（73W）,-,https://global.honda/jp/news/2024/2240411-cb650r.html,,DYTZ10S,,525-118
+cbr650r,Honda,CBR650R,シービーアール650R,2024,8BL-RH17,120/70ZR17M/C（58W）,180/55ZR17M/C（73W）,-,https://global.honda/jp/news/2024/2240411-cb650r.html,,DYTZ10S,,525-118
+cbr400r,Honda,CBR400R,シービーアール400R,2017,2BL-NC47,120/70ZR17M/C(58W),160/60ZR17M/C(69W),-,https://global.honda/jp/news/2017/2170406-cbr400r.html,,DYTZ10S,67926,520-114
+cbr400r,Honda,CBR400R,シービーアール400R,2018,2BL-NC47,120/70ZR17M/C（58W）,160/60ZR17M/C（69W）,-,https://global.honda/jp/news/2018/2180419-cbr400r.html,,DYTZ10S,67926,520-114
+cbr400r,Honda,CBR400R,シービーアール400R,2019,2BL-NC56,120/70ZR17M/C(58W),160/60ZR17M/C(69W),-,https://global.honda/jp/news/2019/2190129-cbr400r.html,,DYTZ8V,67926,520-114
+cbr650r,Honda,CBR650R,シービーアール650R,2019,2BL-RH03,120/70ZR17M/C(58W),180/55ZR17M/C(73W),-,https://global.honda/jp/news/2019/2190121-cbr650r.html,,DYTZ10S,67926,525-118
+cbr400r,Honda,CBR400R,シービーアール400R,2020,2BL-NC56,120/70ZR17M/C 58W,160/60ZR17M/C 69W,-,https://global.honda/jp/news/2020/2200626-cbr400r.html,,DYTZ8V,67926,520-114
+cbr400r,Honda,CBR400R,シービーアール400R,2024,8BL-NC65,120/70ZR17M/C（58W）,160/60ZR17M/C（69W）,-,https://global.honda/jp/news/2024/2240216-cbr400r.html,,DYTZ8V,67926,520-114
+cl250,Honda,CL250,シーエル250,2023,8BK-MC57,110/80R19M/C 59H,150/70R17M/C 69H,-,https://global.honda/jp/news/2023/2230316-cl250.html,,DYTZ8V,67934,520-110
+crf250l,Honda,CRF250L,シーアールエフ250L,2020,2BK-MD47,80/100-21M/C 51P,120/80-18M/C 62P,-,https://global.honda/jp/news/2020/2201113-crf250.html,,DYTZ8V,67934,520-106
+crf250l,Honda,CRF250L,シーアールエフ250L,2023,8BK-MD47,80/100-21M/C 51P,120/80-18M/C 62P,-,https://global.honda/jp/news/2023/2230112-crf250.html,,DYTZ8V,67934,520-106
+gb350c,Honda,GB350 C,ジービー350C,2024,8BL-NC64,100/90-19M/C 57H,130/70-18M/C 63H,-,https://global.honda/jp/news/2024/2240912-gb350c.html,,DYTZ7S,25124,
+rebel500,Honda,レブル500,Rebel500,2017,2BL-PC60,130/90-16M/C 67H,150/80-16M/C 71H,-,https://global.honda/jp/news/2017/2170414-rebel.html,,DYTZ8V,67926,520-112
+rebel500,Honda,レブル500,Rebel500,2019,2BL-PC60,130/90-16M/C 67H,150/80-16M/C 71H,-,https://global.honda/jp/news/2019/2190111-rebel.html,,DYTZ8V,67926,520-112
+rebel500,Honda,レブル500,Rebel500,2020,2BL-PC60,130/90-16M/C 67H,150/80-16M/C 71H,-,https://global.honda/jp/news/2020/2200227-rebel.html,,DYTZ8V,67926,
+rebel500,Honda,レブル500,Rebel500,2022,8BL-PC60,130/90-16M/C 67H,150/80-16M/C 71H,-,https://global.honda/jp/news/2022/2221125-rebel500.html,,DYTZ8V,67926,
+ninja650,Kawasaki,Ninja 650,ニンジャ650,2020,EX650M,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0051-o6ex650mlf-jp-jp-87ca53fc0eed91a6f771e0dd01fb2cf5/index.html,134,,67927,520-114
+ninja650,Kawasaki,Ninja 650,ニンジャ650,2021,EX650M,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0065-o6ex650mmf-jp-jp-d29f92b9ec55474023bef1792592870c/index.html,134,,67927,520-114
+ninja650,Kawasaki,Ninja 650,ニンジャ650,2022,EX650M,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0125-o6ex650mnf-jp-jp-f213247119c2afd6b2bafb275a08b122/index.html,135,,67927,520-114
+ninjazx25r,Kawasaki,Ninja ZX-25R,ニンジャZX-25R,2021,ZX250E,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0020-01-o6zx250emf-jp-jp-b598387b04e3a52812873f3de37ea8fa/index.html,111,DYTX7A-BS,67927,520-116
+ninjazx25r,Kawasaki,Ninja ZX-25R,ニンジャZX-25R,2021,ZX250G,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0020-01-o6zx250emf-jp-jp-b598387b04e3a52812873f3de37ea8fa/index.html,111,,,
+ninjazx25r,Kawasaki,Ninja ZX-25R,ニンジャZX-25R,2022,ZX250E,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0136-o6zx250enf-jp-jp-6f97c2aa9385b296bda4c958287d6e2f/index.html,111,DYTX7A-BS,67927,520-116
+ninjazx25r,Kawasaki,Ninja ZX-25R,ニンジャZX-25R,2022,ZX250G,,,LMAR9G,https://pws.ktivs.net/proxy/manual-files/99806-0136-o6zx250enf-jp-jp-6f97c2aa9385b296bda4c958287d6e2f/index.html,111,,,
+z650,Kawasaki,Z650,ゼット650,2020,ER650K,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0010-o6er650klf-jp-jp-6bad9ca710db9b70b9c4998b3fad0009/index.html,132,,67927,520-114
+z650,Kawasaki,Z650,ゼット650,2022,ER650K,,,CR9EIA-9,https://pws.ktivs.net/proxy/manual-files/99806-0126-o6er650knf-jp-jp-30b7944f8ae6c5644a9b0f67e6ca1156/index.html,135,,67927,520-114
+yzfr25,Yamaha,YZF-R25,ワイゼットエフR25,2018,RG43J,,,-,,,DYTZ8V,67926,520-112
+yzfr25,Yamaha,YZF-R25,ワイゼットエフR25,2019,RG43J,,,-,,,DYTZ8V,67926,520-112
+yzfr25,Yamaha,YZF-R25,ワイゼットエフR25,2020,RG43J,,,-,,,DYTZ8V,67926,520-112
+yzfr25,Yamaha,YZF-R25,ワイゼットエフR25,2021,RG43J,,,-,,,DYTZ8V,67926,520-112
+yzfr25,Yamaha,YZF-R25,ワイゼットエフR25,2022,RG74J,,,-,,,DYTZ8V,67926,520-112
+yzfr25,Yamaha,YZF-R25,ワイゼットエフR25,2023,RG74J,,,-,,,DYTZ8V,67926,520-112
+mt25,Yamaha,MT-25,エムティー25,2020,RG43J,,,-,,,DYTZ8V,67926,520-112
+mt25,Yamaha,MT-25,エムティー25,2021,RG43J,,,-,,,DYTZ8V,67926,520-112
+mt25,Yamaha,MT-25,エムティー25,2022,RG74J,,,-,,,DYTZ8V,67926,520-112
+mt25,Yamaha,MT-25,エムティー25,2024,RG74J,,,-,,,DYTZ8V,,520-112
+serow250,Yamaha,セロー250,SEROW250,2016,DG17J,,,-,,,DYTZ7S,,428-128
+serow250,Yamaha,セロー250,SEROW250,2017,DG17J,,,-,,,DYTZ7S,,428-128
+xsr900,Yamaha,XSR900,エックスエスアール900,2016,RN46J,,,-,,,DYTZ10S,67926,
+gsx250r,Suzuki,GSX250R,ジーエスエックス250R,2017,DN11A,,,-,,,DYTX9-BS,12189,520-116
+gsx250r,Suzuki,GSX250R,ジーエスエックス250R,2018,DN11A,,,-,,,DYTX9-BS,12189,520-116
+gsx250r,Suzuki,GSX250R,ジーエスエックス250R,2019,DN11A,,,-,,,DYTX9-BS,12189,520-116
+gsx250r,Suzuki,GSX250R,ジーエスエックス250R,2020,DN11A,,,-,,,DYTX9-BS,12189,520-116
+gsx250r,Suzuki,GSX250R,ジーエスエックス250R,2023,DN12B,,,-,,,DYTX9-BS,12189,520-116
+gsx250r,Suzuki,GSX250R,ジーエスエックス250R,2024,DN12B,,,-,,,DYTX9-BS,12189,
+gsxs125,Suzuki,GSX-S125,ジーエスエックスS125,2020,DL32B,,,-,,,DYTX5L-BS,67940,428-122
+gsxs125,Suzuki,GSX-S125,ジーエスエックスS125,2021,DL32B,,,-,,,DYTX5L-BS,67940,428-122
+gixxer150,Suzuki,ジクサー150,GIXXER150,2020,ED13N,,,-,,,DYTX7L-BS,67940,428-132
+gixxer150,Suzuki,ジクサー150,GIXXER150,2021,ED13N,,,-,,,DYTX7L-BS,67940,428-132
+vstrom250,Suzuki,Vストローム250,V-Strom250,2017,DS11A,,,-,,,DYTX9-BS,12189,520-116
+vstrom250,Suzuki,Vストローム250,V-Strom250,2018,DS11A,,,-,,,DYTX9-BS,12189,520-116
+vstrom250,Suzuki,Vストローム250,V-Strom250,2019,DS11A,,,-,,,DYTX9-BS,12189,520-116
+vstrom250,Suzuki,Vストローム250,V-Strom250,2023,DS12E,,,-,,,,12189,520-116
+vstrom250,Suzuki,Vストローム250,V-Strom250,2024,DS12E,,,-,,,,12189,520-116

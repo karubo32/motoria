@@ -1,5 +1,6 @@
 """fitments.csv を更新後、python tools/build_parts.py で静的ページを再生成。"""
 import csv
+from urllib.parse import urlencode
 import re
 from collections import defaultdict
 from html import escape
@@ -14,10 +15,13 @@ with (ROOT / 'tools/fitments.csv').open(encoding='utf8') as f:
     for row in csv.DictReader(f):
         slug = row['slug']
         assert re.fullmatch('[a-z0-9-]+', slug)
-        assert row['source'].startswith(('https://global.honda/jp/news/', 'https://pws.ktivs.net/'))
+        assert (row['make'] in ('Suzuki','Yamaha') and not row['source']) or row['source'].startswith(('https://global.honda/jp/news/', 'https://pws.ktivs.net/'))
         assert row['code'] and row['year'].isdigit()
         assert bool(row['front']) == bool(row['rear'])
-        assert row['front'] or row['plug'] not in ('', '-')
+        assert row['front'] or row['plug'] not in ('', '-') or any(row[k] for k in ('battery','oil_filter','chain'))
+        assert not row['chain'] or re.fullmatch(r'(420|428|520|525)-[0-9]{2,3}', row['chain'])
+        assert not row['oil_filter'] or re.fullmatch('[0-9]{5}', row['oil_filter'])
+        assert not row['battery'] or re.fullmatch('DY[A-Z0-9-]+', row['battery'])
         models[slug].append({k: escape(v) for k, v in row.items()})
 
 def write(path, content):
@@ -65,35 +69,69 @@ def render(slug, title, desc, body):
 def unique(rows, field):
     return list(dict.fromkeys(r[field] for r in rows))
 
+MAKERS = {'Honda':'ホンダ', 'Kawasaki':'カワサキ', 'Yamaha':'ヤマハ', 'Suzuki':'スズキ'}
+TYPES = {'battery':'バッテリー', 'oil_filter':'オイルフィルター', 'chain':'チェーン',
+         'front':'タイヤ', 'plug':'プラグ'}
+DAYTONA = 'https://www.daytona.co.jp/files/pv/9/webcatalog/'
+# 公式サイトの媒体登録を確認した後にのみ有効化する。
+TAG = 'motoria-22'
+
+def shopping_links(fields):
+    if not TAG:
+        return ''
+    links = []
+    for label, value in fields:
+        query = label + ' ' + value
+        if label == 'チェーン':
+            query = 'バイク チェーン ' + value.replace('番・', ' ').replace('リンク', 'L')
+        url = 'https://www.amazon.co.jp/s?' + urlencode({'k':query, 'tag':TAG})
+        links.append(f'<a rel="sponsored nofollow noopener" target="_blank" href="{escape(url)}">{label}を探す ↗</a>')
+    return ('<details><summary>Amazon.co.jp で部品を探す（広告）</summary>'
+            '<p>検索結果には適合しない商品も含まれます。購入前に商品説明と現車をご確認ください。</p>'
+            + '<div class="buy">' + ''.join(links) + '</div></details>')
+
+def search_variant(i, row):
+    labels = [label for key,label in TYPES.items() if row[key] not in ('','-')]
+    values = [row[k].replace(' ', '') for k in (*TYPES, 'rear')]
+    return ':'.join([i, *labels, *values])
+
 cards = []
 for slug, rows in models.items():
     rows.sort(key=lambda r: (r['year'], r['code']), reverse=True)
     first = rows[0]
     name, make, alias = (first[k] for k in ('name','make','alias'))
     honda = make == 'Honda'
-    maker = 'ホンダ' if honda else 'カワサキ'
+    maker = MAKERS[make]
     year_type = '発表年' if honda else 'モデル年'
-    tire, plug = bool(first['front']), first['plug'] != '-'
-    parts = '・'.join(k for k, yes in [('タイヤ', tire), ('プラグ', plug)] if yes)
+    parts = '・'.join(label for key,label in TYPES.items() if any(r[key] not in ('','-') for r in rows))
     codes = ' / '.join(unique(rows, 'code'))
     ids = [r['code'] + '-' + r['year'] for r in rows]
     assert len(ids) == len(set(ids))
-    keys = [make, maker, name, alias, slug, codes, parts, *unique(rows, 'plug')]
-    variants = ' '.join(i + ':' + r['plug'] for i, r in zip(ids, rows))
-    keys += [' '.join(unique(rows, 'year')), name.replace(' ', ''), 'ニンジャ' + slug[5:] if slug.startswith('ninja') else '', 'スパークプラグ' if plug else '']
+    keys = [make, maker, name.replace(' ', ''), alias.replace(' ', ''), slug]
+    variants = ' '.join(search_variant(i, r) for i,r in zip(ids,rows))
     cards.append(f"""<li data-make="{make}" data-search="{' '.join(keys)}" data-variants="{variants}">
 <a href="{slug}/"><small>{make}</small><strong>{name}</strong>
 <span>{codes}</span><em>{parts}</em></a></li>""")
     options = ''.join(f'<option value="{i}">{r["year"]}年　{r["code"]}</option>' for i, r in zip(ids, rows))
-    hint = 'Hondaの発表年を表示しています。初度登録年と異なる場合があります。' if honda else 'Kawasakiのモデル年とモデルコードで照合してください。'
+    hint = 'Hondaの発表年を表示しています。初度登録年と異なる場合があります。' if honda else 'モデル年と型式・モデルコードで照合してください。'
     if slug in ('gb350','gb350s'):
         hint += 'GB350とGB350 Sは同じ型式でも後輪サイズが異なります。'
     if slug == 'ct125':
-        hint += 'JA55とJA65で後輪の荷重指数とプラグ品番が異なります。'
+        hint += 'JA55とJA65で後輪の荷重指数と部品番号が異なります。'
     sections = []
     for i, r in zip(ids, rows):
         fields = []
         sources = []
+        if r['battery']:
+            fields.append(('バッテリー', 'デイトナ ' + r['battery']))
+            sources.append(f'<a href="{DAYTONA}battery2026.pdf">デイトナ バッテリー（PDF）↗</a>')
+        if r['oil_filter']:
+            fields.append(('オイルフィルター', 'デイトナ ' + r['oil_filter']))
+            sources.append(f'<a href="{DAYTONA}oil_f2026.pdf">デイトナ フィルター（PDF）↗</a>')
+        if r['chain']:
+            size, links = r['chain'].split('-')
+            fields.append(('チェーン', f'{size}番・{links}リンク'))
+            sources.append(f'<a href="https://didmc.com/chain/maker_{make.lower()}/">D.I.D チェーン適合表 ↗</a>')
         if r['front']:
             fields += [('フロントタイヤ', r['front']), ('リアタイヤ', r['rear'])]
             sources.append(f'<a href="{r["source"]}">Honda 主要諸元 ↗</a>')
@@ -106,27 +144,29 @@ for slug, rows in models.items():
                 sources.append(f'<a href="https://faq.kawasaki-motors.com/faq/show/1332?site_domain=default">Kawasaki 取扱説明書の閲覧方法 ↗</a>　該当箇所は{r["page"]}ページ')
         values = ''.join(f'<div><dt>{label}</dt><dd>{val}</dd></div>' for label,val in fields)
         sections.append(f"""<article id="{i}"><h2>{r['code']} <small>{r['year']}年{year_type.removesuffix('年')}</small></h2>
-<dl>{values}</dl><div class="sources">出典　{'　'.join(sources)}</div></article>""")
+<dl>{values}</dl><div class="sources">出典　{'　'.join(sources)}</div>{shopping_links(fields)}</article>""")
+    disclosure = ('<p class="ad">広告を含みます。Amazonのアソシエイトとして、Motoriaは適格販売により収入を得ています。</p>' if TAG else '')
     details = f"""<div class="hero"><div class="wrap"><a href="../">← 適合パーツ検索</a>
 <h1>{name}</h1><p>{maker}　国内仕様　/　{parts}</p></div></div>
 <div class="wrap spec"><form hidden><label for="variant">{year_type}・型式を選ぶ</label>
 <select id="variant"><option value="">すべての仕様を比較</option>{options}</select></form>
 <p>{hint} 掲載のない年や改造車への適合は未確認です。購入前に現車と取扱説明書、部品メーカーの適合表をご確認ください。</p>
+<p>掲載品番は交換候補の一例です。記載のない部品は未確認です。チェーンは純正スプロケットを前提とし、強度やシールの指定も適合表でご確認ください。</p>{disclosure}
 {''.join(sections)}<a href="../">← ほかの車種を探す</a></div>"""
     render(slug, f'{name}の適合パーツ（{parts}）', f'{maker} {name}（{codes}）の{parts}の規格・品番を{year_type}別に確認。メーカー資料へのリンク付き。', details)
 
-render('', 'バイクの車種別適合パーツ検索', '車種名・型式・プラグ品番から、国内仕様のバイクのタイヤサイズやスパークプラグを検索できます。', f"""
+render('', 'バイクの車種別適合パーツ検索', '車種名・型式・部品番号から、国内仕様のバイクのバッテリー、オイルフィルター、チェーン、タイヤ、プラグを検索できます。', f"""
 <div class="hero finder"><div class="wrap">
 <span class="eyebrow">MOTORIA　 /　 PARTS FINDER</span>
 <h1>車種別<span>適合パーツ検索</span></h1>
-<p>愛車のタイヤサイズやプラグ品番を、メーカー資料と一緒に確認できます。</p>
-<form hidden role="search"><label class="query"><input id="q" aria-label="車種名・型式・プラグ品番" type="search" placeholder="車種名・型式・プラグ品番" maxlength="80"></label>
+<p>愛車の消耗品の規格と品番を、メーカー資料と一緒に確認できます。</p>
+<form hidden role="search"><label class="query"><input id="q" aria-label="車種名・型式・部品番号" type="search" placeholder="車種名・型式・部品番号" maxlength="80"></label>
 <div class="quick">例 <button type="button">レブル250</button><button type="button">PCX</button><button type="button">JA65</button><button type="button">Ninja 400</button></div></form>
 </div></div>
 <section class="wrap results"><div class="bar"><h2>掲載車種 <span id="count" aria-live="polite">{len(cards)}件</span></h2>
-<div id="filters" hidden><select id="make" aria-label="メーカー"><option value="">全メーカー</option><option>Honda</option><option>Kawasaki</option></select>
-<select id="kind" aria-label="部品"><option value="">全パーツ</option><option>タイヤ</option><option>プラグ</option></select></div></div>
-<p>国内仕様が対象です。Hondaは発表年、Kawasakiはモデル年を掲載しています。</p>
+<div id="filters" hidden><select id="make" aria-label="メーカー"><option value="">全メーカー</option>{''.join(f'<option>{m}</option>' for m in MAKERS)}</select>
+<select id="kind" aria-label="部品"><option value="">全パーツ</option>{''.join(f'<option>{k}</option>' for k in TYPES.values())}</select></div></div>
+<p>国内仕様が対象です。Hondaは発表年、その他はモデル年を掲載しています。</p>
 <ul>{''.join(cards)}</ul>
 <div id="empty" hidden>該当する車種がありません。型式の一部でも検索できます。<br><button type="button">条件をクリア</button></div></section>""")
 urls = ['', 'parts/'] + [f'parts/{slug}/' for slug in models]

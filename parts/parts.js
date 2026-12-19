@@ -30,19 +30,33 @@ if (select) {
     .replace(/[ぁ-ゖ]/g, c => String.fromCharCode(c.charCodeAt(0) + 96))
     .replace(/[・\s‐‑−-]/g, '');
 
+  // JA65 が Ninja650 の途中に一致するなど、型式の誤検出を防ぐ。
+  const codes = new Set(cards.flatMap(card => card.dataset.variants.split(' ').map(id =>
+    normalize(id.split(':')[0].split('-').at(-2)))));
   function filter() {
-    const words = q.value.normalize('NFKC').trim().replace(/GB350\s+S\b/i, 'GB350S').split(/\s+/).map(normalize).filter(Boolean);
+    const words = q.value.normalize('NFKC').trim()
+      .replace(/GB350\s+([SC])\b/i, 'GB350$1')
+      .replace(/スパークプラグ/g, 'プラグ').replace(/フィルタ(?!ー)/g,'フィルター')
+      .split(/\s+/).map(normalize).filter(Boolean);
     let count = 0;
     for (const item of cards) {
       const d = item.dataset;
-      const tokens = d.search.split(' ').map(normalize);
-      const match = words.every(w => tokens.some(t => t.includes(w)));
+      const names = d.search.split(' ').map(normalize);
       const ids = d.variants.split(' ');
-      const specific = words.filter(w => w.length >= 3 && ids.some(id => id.split(':').some(t => normalize(t).includes(w))));
-      const fits = ids.filter(id => specific.every(w => id.split(':').some(t => normalize(t).includes(w))));
-      item.hidden = !match || !fits.length || (make.value && d.make !== make.value) || !d.search.includes(kind.value);
+      // 型式、年、品番とカテゴリを必ず同じ仕様内で照合する。
+      const fits = ids.filter(id => {
+        const tokens = id.split(':').map(normalize);
+        return (!kind.value || tokens.includes(kind.value)) &&
+          words.every(w => {
+            const parts = id.split(':')[0].split('-');
+            if (codes.has(w)) return normalize(parts.at(-2)) === w;
+            if (/^20[0-9]{2}$/.test(w)) return parts.at(-1) === w;
+            return names.some(n => n.includes(w)) || tokens.some(t => t.includes(w));
+          });
+      });
+      item.hidden = !fits.length || (make.value && d.make !== make.value);
       const link = item.querySelector('a');
-      link.hash = specific.length && fits.length < ids.length ? fits.map(f => f.split(':')[0]).join(',') : '';
+      link.hash = fits.length && fits.length < ids.length ? fits.map(f => f.split(':')[0]).join(',') : '';
       if (!item.hidden) count++;
     }
     byId('count').textContent = count + '件';
