@@ -72,3 +72,9 @@ summary{cursor:pointer;font-weight:600;font-size:14px;color:#71410b}
 #filters select{min-width:0}
 li em{line-height:1.8;word-break:keep-all;overflow-wrap:anywhere}
 @media(max-width:600px){#filters{width:100%}#filters select{flex:1 1 auto}li em{word-break:normal}}
+
+.maintenance{margin:1.3rem 0;padding:1rem;border-radius:12px;background:rgba(127,127,127,.08)}
+.maintenance h3{font-size:1rem;margin:0 0 .6rem}
+.maintenance p{font-size:.875rem;line-height:1.7;margin:.7rem 0;overflow-wrap:anywhere}
+.maintenance h3:not(:first-child){margin-top:1.5rem}
+.maintenance dd{white-space:normal;overflow-wrap:anywhere}

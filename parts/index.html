@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>バイクの車種別適合パーツ検索 | Motoria</title>
-<meta name="description" content="車種名・型式・部品番号から、国内仕様のバイクのバッテリー、オイルフィルター、チェーン、タイヤ、プラグを検索できます。">
+<title>バイクの車種別適合パーツ検索・オイル量・空気圧 | Motoria</title>
+<meta name="description" content="車種名・型式・部品番号から、国内仕様のバイクのバッテリー、オイルフィルター、チェーン、タイヤ、プラグや一部車種のオイル量・粘度・空気圧を検索できます。">
 <link rel="canonical" href="https://motoria.pages.dev/parts/">
 <script id="github-pages-redirect">
 if (location.hostname === 'karubo32.github.io') {
@@ -12,8 +12,8 @@ if (location.hostname === 'karubo32.github.io') {
 }
 </script>
 <meta property="og:url" content="https://motoria.pages.dev/parts/">
-<meta property="og:title" content="バイクの車種別適合パーツ検索 | Motoria">
-<meta property="og:description" content="車種名・型式・部品番号から、国内仕様のバイクのバッテリー、オイルフィルター、チェーン、タイヤ、プラグを検索できます。">
+<meta property="og:title" content="バイクの車種別適合パーツ検索・オイル量・空気圧 | Motoria">
+<meta property="og:description" content="車種名・型式・部品番号から、国内仕様のバイクのバッテリー、オイルフィルター、チェーン、タイヤ、プラグや一部車種のオイル量・粘度・空気圧を検索できます。">
 <meta property="og:image" content="https://motoria.pages.dev/img/ogp.jpg">
 <link rel="icon" href="../img/icon.png">
 <link rel="stylesheet" href="../parts/parts.css">
@@ -22,105 +22,225 @@ if (location.hostname === 'karubo32.github.io') {
 </head>
 <body>
 <header><div class="wrap"><a class="brand" href="../"><img width="32" height="32" src="../img/icon.png" alt="">Motoria</a>
-<a href="../">アプリ紹介</a><a class="orange" href="https://play.google.com/store/apps/details?id=com.tetoworks.motoria&amp;referrer=utm_source%3Dmotoria_site%26utm_medium%3Dreferral%26utm_content%3Dparts_search" data-play="parts_search_header">無料ダウンロード</a></div></header>
+<a href="../">アプリ紹介</a><a class="orange" href="https://play.google.com/store/apps/details?id=com.tetoworks.motoria&amp;referrer=utm_source%3Dmotoria_site%26utm_medium%3Dreferral%26utm_content%3Dparts_search_header" data-play="parts_search_header">無料ダウンロード</a></div></header>
 <main>
 <div class="hero finder"><div class="wrap">
 <span class="eyebrow">MOTORIA　 /　 PARTS FINDER</span>
 <h1>車種別<span>適合パーツ検索</span></h1>
-<p>愛車の消耗品の規格と品番を、メーカー資料と一緒に確認できます。</p>
+<p>国内100車種の消耗品を検索。オイル量・粘度・空気圧は掲載のある車種に絞り込めます。</p>
 <form hidden role="search"><label class="query"><input id="q" aria-label="車種名・型式・部品番号" type="search" placeholder="車種名・型式・部品番号" maxlength="80"></label>
 <div class="quick">例 <button type="button">レブル250</button><button type="button">PCX</button><button type="button">JA65</button><button type="button">Ninja 400</button></div></form>
 </div></div>
-<section class="wrap results"><div class="bar"><h2>掲載車種 <span id="count" aria-live="polite">40件</span></h2>
+<section class="wrap results"><div class="bar"><h2>掲載車種 <span id="count" aria-live="polite">100件</span></h2>
 <div id="filters" hidden><select id="make" aria-label="メーカー"><option value="">全メーカー</option><option>Honda</option><option>Kawasaki</option><option>Yamaha</option><option>Suzuki</option></select>
-<select id="kind" aria-label="部品"><option value="">全パーツ</option><option>バッテリー</option><option>オイルフィルター</option><option>チェーン</option><option>タイヤ</option><option>プラグ</option></select></div></div>
+<select id="kind" aria-label="掲載項目"><option value="">全項目</option><option>バッテリー</option><option>オイルフィルター</option><option>チェーン</option><option>タイヤ</option><option>プラグ</option><option>オイル量</option><option>粘度</option><option>空気圧</option></select></div></div>
 <p>国内仕様が対象です。Hondaは発表年、その他はモデル年を掲載しています。</p>
-<ul><li data-make="Honda" data-search="Honda ホンダ レブル250 Rebel250 rebel250" data-variants="8BK-MC49-2025:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ8V:67934:520-110:130/90-16M/C（67H）:SIMR8A9:150/80-16M/C（71H） 8BK-MC49-2022:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ8V:67934:520-110:130/90-16M/C67H:SIMR8A9:150/80-16M/C71H 2BK-MC49-2020:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ8V:67934:520-110:130/90-16M/C67H:SIMR8A9:150/80-16M/C71H">
+<ul><li data-make="Honda" data-search="Honda ホンダ レブル250 Rebel250 rebel250" data-variants="8BK-MC49-2025:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ8V:67934:520-110:130/90-16M/C（67H）:SIMR8A9::::150/80-16M/C（71H）: 8BK-MC49-2022:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ8V:67934:520-110:130/90-16M/C67H:SIMR8A9::::150/80-16M/C71H: 2BK-MC49-2020:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ8V:67934:520-110:130/90-16M/C67H:SIMR8A9::::150/80-16M/C71H:">
 <a href="rebel250/"><small>Honda</small><strong>レブル250</strong>
-<span>8BK-MC49 / 2BK-MC49</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ PCX PCX125 pcx" data-variants="8BJ-JK05-2025:バッテリー:タイヤ:プラグ:DYTZ8V:::110/70-14M/C50P:LMAR8L-9:130/70-13M/C63P 8BJ-JK05-2023:バッテリー:タイヤ:プラグ:DYTZ8V:::110/70-14M/C50P:LMAR8L-9:130/70-13M/C63P 2BJ-JK05-2022:バッテリー:タイヤ:プラグ:DYTZ8V:::110/70-14M/C50P:LMAR8L-9:130/70-13M/C63P">
+<span>8BK-MC49 / 2BK-MC49</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ PCX PCX125 pcx" data-variants="8BJ-JK05-2025:バッテリー:タイヤ:プラグ:DYTZ8V:::110/70-14M/C50P:LMAR8L-9::::130/70-13M/C63P: 8BJ-JK05-2023:バッテリー:タイヤ:プラグ:DYTZ8V:::110/70-14M/C50P:LMAR8L-9::::130/70-13M/C63P: 2BJ-JK05-2022:バッテリー:タイヤ:プラグ:DYTZ8V:::110/70-14M/C50P:LMAR8L-9::::130/70-13M/C63P:">
 <a href="pcx/"><small>Honda</small><strong>PCX</strong>
-<span>8BJ-JK05 / 2BJ-JK05</span><em>バッテリー・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CT125・ハンターカブ HunterCub ct125" data-variants="8BJ-JA65-2026:チェーン:タイヤ:プラグ:::428-108:80/90-17M/C44P:CPR7EA-9S:80/90-17M/C50P 8BJ-JA65-2024:チェーン:タイヤ:プラグ:::428-108:80/90-17M/C44P:CPR7EA-9S:80/90-17M/C50P 8BJ-JA65-2023:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ5S:25124:428-108:80/90-17M/C44P:CPR7EA-9S:80/90-17M/C50P 8BJ-JA65-2022:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ5S:25124:428-108:80/90-17M/C44P:CPR7EA-9S:80/90-17M/C50P 2BJ-JA55-2021:バッテリー:チェーン:タイヤ:プラグ:DYTZ5S::428-108:80/90-17M/C44P:CPR6EA-9:80/90-17M/C44P 2BJ-JA55-2020:バッテリー:チェーン:タイヤ:プラグ:DYTZ5S::428-108:80/90-17M/C44P:CPR6EA-9:80/90-17M/C44P">
+<span>8BJ-JK05 / 2BJ-JK05</span><em>バッテリー・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CT125・ハンターカブ HunterCub ct125" data-variants="8BJ-JA65-2026:チェーン:タイヤ:プラグ:::428-108:80/90-17M/C44P:CPR7EA-9S::::80/90-17M/C50P: 8BJ-JA65-2024:チェーン:タイヤ:プラグ:::428-108:80/90-17M/C44P:CPR7EA-9S::::80/90-17M/C50P: 8BJ-JA65-2023:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ5S:25124:428-108:80/90-17M/C44P:CPR7EA-9S::::80/90-17M/C50P: 8BJ-JA65-2022:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ5S:25124:428-108:80/90-17M/C44P:CPR7EA-9S::::80/90-17M/C50P: 2BJ-JA55-2021:バッテリー:チェーン:タイヤ:プラグ:DYTZ5S::428-108:80/90-17M/C44P:CPR6EA-9::::80/90-17M/C44P: 2BJ-JA55-2020:バッテリー:チェーン:タイヤ:プラグ:DYTZ5S::428-108:80/90-17M/C44P:CPR6EA-9::::80/90-17M/C44P:">
 <a href="ct125/"><small>Honda</small><strong>CT125・ハンターカブ</strong>
-<span>8BJ-JA65 / 2BJ-JA55</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ GB350 ジービー350 gb350" data-variants="8BL-NC59-2025:バッテリー:オイルフィルター:タイヤ:プラグ:DYTZ7S:25124::100/90-19M/C57H:MR6K-9:130/70-18M/C63H 2BL-NC59-2021:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ7S:25124:520-104:100/90-19M/C57H:MR6K-9:130/70-18M/C63H">
+<span>8BJ-JA65 / 2BJ-JA55</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ GB350 ジービー350 gb350" data-variants="8BL-NC59-2025:バッテリー:オイルフィルター:タイヤ:プラグ:DYTZ7S:25124::100/90-19M/C57H:MR6K-9::::130/70-18M/C63H: 2BL-NC59-2021:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ7S:25124:520-104:100/90-19M/C57H:MR6K-9::::130/70-18M/C63H:">
 <a href="gb350/"><small>Honda</small><strong>GB350</strong>
-<span>8BL-NC59 / 2BL-NC59</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ GB350S ジービー350S gb350s" data-variants="8BL-NC59-2025:バッテリー:オイルフィルター:タイヤ:DYTZ7S:25124::100/90-19M/C57H:-:150/70R17M/C69H 2BL-NC59-2021:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ7S:25124:520-104:100/90-19M/C57H:-:150/70R17M/C69H">
+<span>8BL-NC59 / 2BL-NC59</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ GB350S ジービー350S gb350s" data-variants="8BL-NC59-2025:バッテリー:オイルフィルター:タイヤ:DYTZ7S:25124::100/90-19M/C57H:-::::150/70R17M/C69H: 2BL-NC59-2021:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ7S:25124:520-104:100/90-19M/C57H:-::::150/70R17M/C69H:">
 <a href="gb350s/"><small>Honda</small><strong>GB350 S</strong>
-<span>8BL-NC59 / 2BL-NC59</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ モンキー125 Monkey125 monkey125" data-variants="8BJ-JB05-2026:チェーン:タイヤ:プラグ:::420-98:120/80-1265J:CPR7EA-9S:130/80-1269J 8BJ-JB05-2024:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ5S:25124:420-98:120/80-1265J:CPR7EA-9S:130/80-1269J 8BJ-JB03-2023:チェーン:タイヤ:プラグ:::420-98:120/80-1265J:CPR7EA-9S:130/80-1269J 8BJ-JB03-2021:バッテリー:チェーン:タイヤ:プラグ:DYTZ5S::420-98:120/80-1265J:CPR7EA-9S:130/80-1269J">
+<span>8BL-NC59 / 2BL-NC59</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ モンキー125 Monkey125 monkey125" data-variants="8BJ-JB05-2026:チェーン:タイヤ:プラグ:::420-98:120/80-1265J:CPR7EA-9S::::130/80-1269J: 8BJ-JB05-2024:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ5S:25124:420-98:120/80-1265J:CPR7EA-9S::::130/80-1269J: 8BJ-JB03-2023:チェーン:タイヤ:プラグ:::420-98:120/80-1265J:CPR7EA-9S::::130/80-1269J: 8BJ-JB03-2021:バッテリー:チェーン:タイヤ:プラグ:DYTZ5S::420-98:120/80-1265J:CPR7EA-9S::::130/80-1269J:">
 <a href="monkey125/"><small>Honda</small><strong>モンキー125</strong>
-<span>8BJ-JB05 / 8BJ-JB03</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CBR250RR シービーアール250RR cbr250rr" data-variants="8BK-MC51-2025:チェーン:タイヤ:プラグ:::520-112:110/70R17M/C54H:SILMAR9C9:140/70R17M/C66H 8BK-MC51-2023:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ7S:67926:520-112:110/70R17M/C54H:SILMAR9C9:140/70R17M/C66H 2BK-MC51-2021:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ7S:67926:520-112:110/70R17M/C54H:SILMAR9C9:140/70R17M/C66H">
+<span>8BJ-JB05 / 8BJ-JB03</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CBR250RR シービーアール250RR cbr250rr" data-variants="8BK-MC51-2025:チェーン:タイヤ:プラグ:::520-112:110/70R17M/C54H:SILMAR9C9::::140/70R17M/C66H: 8BK-MC51-2023:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ7S:67926:520-112:110/70R17M/C54H:SILMAR9C9::::140/70R17M/C66H: 2BK-MC51-2021:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ7S:67926:520-112:110/70R17M/C54H:SILMAR9C9::::140/70R17M/C66H:">
 <a href="cbr250rr/"><small>Honda</small><strong>CBR250RR</strong>
-<span>8BK-MC51 / 2BK-MC51</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ ダックス125 Dax125 dax125" data-variants="8BJ-JB06-2026:タイヤ:プラグ::::120/70-1251L:CPR7EA-9S:130/70-1256L 8BJ-JB06-2024:チェーン:タイヤ:プラグ:::420-106:120/70-1251L:CPR7EA-9S:130/70-1256L 8BJ-JB04-2023:バッテリー:チェーン:タイヤ:プラグ:DYTZ5S::420-106:120/70-1251L:CPR7EA-9S:130/70-1256L 8BJ-JB04-2022:タイヤ:プラグ::::120/70-1251L:CPR7EA-9S:130/70-1256L">
+<span>8BK-MC51 / 2BK-MC51</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ ダックス125 Dax125 dax125" data-variants="8BJ-JB06-2026:タイヤ:プラグ::::120/70-1251L:CPR7EA-9S::::130/70-1256L: 8BJ-JB06-2024:チェーン:タイヤ:プラグ:::420-106:120/70-1251L:CPR7EA-9S::::130/70-1256L: 8BJ-JB04-2023:バッテリー:チェーン:タイヤ:プラグ:DYTZ5S::420-106:120/70-1251L:CPR7EA-9S::::130/70-1256L: 8BJ-JB04-2022:タイヤ:プラグ::::120/70-1251L:CPR7EA-9S::::130/70-1256L:">
 <a href="dax125/"><small>Honda</small><strong>ダックス125</strong>
-<span>8BJ-JB06 / 8BJ-JB04</span><em>バッテリー・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ クロスカブ110 CrossCub110 crosscub110" data-variants="8BJ-JA60-2025:チェーン:タイヤ:プラグ:::428-102:80/90-17M/C44P:CPR8EA-9S:80/90-17M/C44P 8BJ-JA60-2023:バッテリー:チェーン:タイヤ:プラグ:DYTZ4V::428-102:80/90-17M/C44P:CPR8EA-9S:80/90-17M/C44P 8BJ-JA60-2022:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ4V:25124:428-102:80/90-17M/C44P:CPR8EA-9S:80/90-17M/C44P">
+<span>8BJ-JB06 / 8BJ-JB04</span><em>バッテリー・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ クロスカブ110 CrossCub110 crosscub110" data-variants="8BJ-JA60-2025:チェーン:タイヤ:プラグ:::428-102:80/90-17M/C44P:CPR8EA-9S::::80/90-17M/C44P: 8BJ-JA60-2023:バッテリー:チェーン:タイヤ:プラグ:DYTZ4V::428-102:80/90-17M/C44P:CPR8EA-9S::::80/90-17M/C44P: 8BJ-JA60-2022:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ4V:25124:428-102:80/90-17M/C44P:CPR8EA-9S::::80/90-17M/C44P:">
 <a href="crosscub110/"><small>Honda</small><strong>クロスカブ110</strong>
-<span>8BJ-JA60</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ スーパーカブ110 SuperCub110 supercub110" data-variants="8BJ-JA59-2025:チェーン:タイヤ:プラグ:::428-100:70/90-17M/C38P:CPR8EA-9S:80/90-17M/C50P 8BJ-JA59-2023:バッテリー:チェーン:タイヤ:プラグ:DYTZ4V::428-100:70/90-17M/C38P:CPR8EA-9S:80/90-17M/C50P 8BJ-JA59-2022:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ4V:25124:428-100:70/90-17M/C38P:CPR8EA-9S:80/90-17M/C50P">
+<span>8BJ-JA60</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ スーパーカブ110 SuperCub110 supercub110" data-variants="8BJ-JA59-2025:チェーン:タイヤ:プラグ:::428-100:70/90-17M/C38P:CPR8EA-9S::::80/90-17M/C50P: 8BJ-JA59-2023:バッテリー:チェーン:タイヤ:プラグ:DYTZ4V::428-100:70/90-17M/C38P:CPR8EA-9S::::80/90-17M/C50P: 8BJ-JA59-2022:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ4V:25124:428-100:70/90-17M/C38P:CPR8EA-9S::::80/90-17M/C50P:">
 <a href="supercub110/"><small>Honda</small><strong>スーパーカブ110</strong>
-<span>8BJ-JA59</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ グロム Grom grom" data-variants="8BJ-JC92-2026:タイヤ:プラグ::::120/70-1251L:CPR7EA-9S:130/70-1256L 8BJ-JC92-2024:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ5S:25124:420-108:120/70-1251L:CPR7EA-9S:130/70-1256L 8BJ-JC92-2023:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ5S:25124:420-108:120/70-1251L:CPR7EA-9S:130/70-1256L 2BJ-JC92-2021:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ5S:25124:420-108:120/70-1251L:CPR7EA-9S:130/70-1256L">
+<span>8BJ-JA59</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ グロム Grom grom" data-variants="8BJ-JC92-2026:タイヤ:プラグ::::120/70-1251L:CPR7EA-9S::::130/70-1256L: 8BJ-JC92-2024:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ5S:25124:420-108:120/70-1251L:CPR7EA-9S::::130/70-1256L: 8BJ-JC92-2023:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ5S:25124:420-108:120/70-1251L:CPR7EA-9S::::130/70-1256L: 2BJ-JC92-2021:バッテリー:オイルフィルター:チェーン:タイヤ:プラグ:DYTZ5S:25124:420-108:120/70-1251L:CPR7EA-9S::::130/70-1256L:">
 <a href="grom/"><small>Honda</small><strong>グロム</strong>
-<span>8BJ-JC92 / 2BJ-JC92</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ PCX160 ピーシーエックス160 pcx160" data-variants="8BK-KF47-2025:タイヤ:プラグ::::110/70-14M/C50P:LMAR8L-9:130/70-13M/C63P 8BK-KF47-2023:バッテリー:タイヤ:プラグ:DYTZ8V:::110/70-14M/C50P:LMAR8L-9:130/70-13M/C63P 2BK-KF47-2022:バッテリー:タイヤ:プラグ:DYTZ8V:::110/70-14M/C50P:LMAR8L-9:130/70-13M/C63P">
+<span>8BJ-JC92 / 2BJ-JC92</span><em>バッテリー・オイルフィルター・チェーン・タイヤ・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ PCX160 ピーシーエックス160 pcx160" data-variants="8BK-KF47-2025:タイヤ:プラグ::::110/70-14M/C50P:LMAR8L-9::::130/70-13M/C63P: 8BK-KF47-2023:バッテリー:タイヤ:プラグ:DYTZ8V:::110/70-14M/C50P:LMAR8L-9::::130/70-13M/C63P: 2BK-KF47-2022:バッテリー:タイヤ:プラグ:DYTZ8V:::110/70-14M/C50P:LMAR8L-9::::130/70-13M/C63P:">
 <a href="pcx160/"><small>Honda</small><strong>PCX160</strong>
-<span>8BK-KF47 / 2BK-KF47</span><em>バッテリー・タイヤ・プラグ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Ninja250 ニンジャ250 ninja250" data-variants="EX250P-2022:バッテリー:オイルフィルター:チェーン:プラグ:DYTX9-BS:67927:520-106::SILMAR9B9: EX250P-2021:バッテリー:オイルフィルター:チェーン:プラグ:DYTX9-BS:67927:520-106::SILMAR9B9: EX250P-2020:バッテリー:オイルフィルター:チェーン:プラグ:DYTX9-BS:67927:520-106::SILMAR9B9: EX250P-2019:バッテリー:オイルフィルター:チェーン:プラグ:DYTX9-BS:67927:520-106::SILMAR9B9: EX250P-2018:バッテリー:オイルフィルター:チェーン:プラグ:DYTX9-BS:67927:520-106::SILMAR9B9:">
+<span>8BK-KF47 / 2BK-KF47</span><em>バッテリー・タイヤ・プラグ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Ninja250 ニンジャ250 ninja250" data-variants="EX250P-2022:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX9-BS:67927:520-106::SILMAR9B9:1.3:10W-40:200/225::1.7 EX250P-2021:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX9-BS:67927:520-106::SILMAR9B9:1.3:10W-40:200/225::1.7 EX250P-2020:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX9-BS:67927:520-106::SILMAR9B9:1.3:10W-40:200/225::1.7 EX250P-2019:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX9-BS:67927:520-106::SILMAR9B9:1.3:10W-40:200/225::1.7 EX250P-2018:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX9-BS:67927:520-106::SILMAR9B9:1.3:10W-40:200/225::1.7">
 <a href="ninja250/"><small>Kawasaki</small><strong>Ninja 250</strong>
-<span>EX250P</span><em>バッテリー・オイルフィルター・チェーン・プラグ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Ninja400 ニンジャ400 ninja400" data-variants="EX400G-2022:オイルフィルター:チェーン:プラグ::67927:520-106::LMAR9G: EX400G-2021:オイルフィルター:チェーン:プラグ::67927:520-106::LMAR9G: EX400G-2020:オイルフィルター:チェーン:プラグ::67927:520-106::LMAR9G: EX400G-2019:オイルフィルター:チェーン:プラグ::67927:520-106::LMAR9G: EX400G-2018:オイルフィルター:チェーン:プラグ::67927:520-106::LMAR9G:">
+<span>EX250P</span><em>バッテリー・オイルフィルター・チェーン・プラグ・オイル量・粘度・空気圧</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Ninja400 ニンジャ400 ninja400" data-variants="EX400G-2022:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::LMAR9G:1.6:10W-40:200/225::2.0 EX400G-2021:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::LMAR9G:1.6:10W-40:200/225::2.0 EX400G-2020:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::LMAR9G:1.6:10W-40:200/225::2.0 EX400G-2019:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::LMAR9G:1.6:10W-40:200/225::2.0 EX400G-2018:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::LMAR9G:1.6:10W-40:200/225::2.0">
 <a href="ninja400/"><small>Kawasaki</small><strong>Ninja 400</strong>
-<span>EX400G</span><em>オイルフィルター・チェーン・プラグ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ W800 W800 w800" data-variants="EJ800G-2022:オイルフィルター:プラグ::67927:::CR8E: EJ800F-2022:オイルフィルター:プラグ::67927:::CR8E: EJ800E-2022:バッテリー:オイルフィルター:プラグ:DYTX12-BS:67927:::CR8E: EJ800D-2021:オイルフィルター:プラグ::67927:::CR8E: EJ800C-2021:オイルフィルター:プラグ::67927:::CR8E: EJ800B-2021:バッテリー:オイルフィルター:プラグ:DYTX12-BS:67927:::CR8E: EJ800D-2020:オイルフィルター:プラグ::67927:::CR8E: EJ800C-2020:オイルフィルター:プラグ::67927:::CR8E: EJ800B-2020:バッテリー:オイルフィルター:プラグ:DYTX12-BS:67927:::CR8E: EJ800C-2019:オイルフィルター:プラグ::67927:::CR8E: EJ800B-2019:バッテリー:オイルフィルター:プラグ:DYTX12-BS:67927:::CR8E:">
+<span>EX400G</span><em>オイルフィルター・チェーン・プラグ・オイル量・粘度・空気圧</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ W800 W800 w800" data-variants="EJ800G-2022:オイルフィルター:プラグ:オイル量:粘度:空気圧::67927:::CR8E:2.7:10W-40:200/225/250::2.9 EJ800F-2022:オイルフィルター:プラグ:オイル量:粘度:空気圧::67927:::CR8E:2.7:10W-40:200/225/250::2.9 EJ800E-2022:バッテリー:オイルフィルター:プラグ:オイル量:粘度:空気圧:DYTX12-BS:67927:::CR8E:2.7:10W-40:200/225/250::2.9 EJ800D-2021:オイルフィルター:プラグ:オイル量:粘度:空気圧::67927:::CR8E:2.7:10W-40:200/225/250::2.9 EJ800C-2021:オイルフィルター:プラグ:オイル量:粘度:空気圧::67927:::CR8E:2.7:10W-40:200/225/250::2.9 EJ800B-2021:バッテリー:オイルフィルター:プラグ:オイル量:粘度:空気圧:DYTX12-BS:67927:::CR8E:2.7:10W-40:200/225/250::2.9 EJ800D-2020:オイルフィルター:プラグ:オイル量:粘度:空気圧::67927:::CR8E:2.7:10W-40:200/225/250::2.9 EJ800C-2020:オイルフィルター:プラグ:オイル量:粘度:空気圧::67927:::CR8E:2.7:10W-40:200/225/250::2.9 EJ800B-2020:バッテリー:オイルフィルター:プラグ:オイル量:粘度:空気圧:DYTX12-BS:67927:::CR8E:2.7:10W-40:200/225/250::2.9 EJ800C-2019:オイルフィルター:プラグ:オイル量:粘度:空気圧::67927:::CR8E:2.7:10W-40:200/225/250::2.9 EJ800B-2019:バッテリー:オイルフィルター:プラグ:オイル量:粘度:空気圧:DYTX12-BS:67927:::CR8E:2.7:10W-40:200/225/250::2.9">
 <a href="w800/"><small>Kawasaki</small><strong>W800</strong>
-<span>EJ800G / EJ800F / EJ800E / EJ800D / EJ800C / EJ800B</span><em>バッテリー・オイルフィルター・プラグ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Z125PRO ゼット125PRO z125pro" data-variants="BR125H-2021:バッテリー:オイルフィルター:チェーン:プラグ:DYTX4L-BS:67934:420-100::CR6HSA: BR125H-2020:バッテリー:オイルフィルター:チェーン:プラグ:DYTX4L-BS:67934:420-100::CR6HSA: BR125H-2019:バッテリー:オイルフィルター:チェーン:プラグ:DYTX4L-BS:67934:420-100::CR6HSA: BR125H-2018:バッテリー:オイルフィルター:チェーン:プラグ:DYTX4L-BS:67934:420-100::CR6HSA:">
+<span>EJ800G / EJ800F / EJ800E / EJ800D / EJ800C / EJ800B</span><em>バッテリー・オイルフィルター・プラグ・オイル量・粘度・空気圧</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Z125PRO ゼット125PRO z125pro" data-variants="BR125H-2021:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX4L-BS:67934:420-100::CR6HSA:0.8:10W-40:150/200::0.9 BR125H-2020:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX4L-BS:67934:420-100::CR6HSA:0.8:10W-40:150/200::0.9 BR125H-2019:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX4L-BS:67934:420-100::CR6HSA:0.8:10W-40:150/200::0.9 BR125H-2018:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX4L-BS:67934:420-100::CR6HSA:0.8:10W-40:150/200::0.9">
 <a href="z125pro/"><small>Kawasaki</small><strong>Z125 PRO</strong>
-<span>BR125H</span><em>バッテリー・オイルフィルター・チェーン・プラグ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Z250 ゼット250 z250" data-variants="ER250E-2022:オイルフィルター:チェーン:プラグ::67927:520-106::SILMAR9B9: ER250E-2021:オイルフィルター:チェーン:プラグ::67927:520-106::SILMAR9B9: ER250E-2020:オイルフィルター:チェーン:プラグ::67927:520-106::SILMAR9B9: ER250E-2019:オイルフィルター:チェーン:プラグ::67927:520-106::SILMAR9B9:">
+<span>BR125H</span><em>バッテリー・オイルフィルター・チェーン・プラグ・オイル量・粘度・空気圧</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Z250 ゼット250 z250" data-variants="ER250E-2022:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::SILMAR9B9:1.3:10W-40:200/225::1.7 ER250E-2021:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::SILMAR9B9:1.3:10W-40:200/225::1.7 ER250E-2020:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::SILMAR9B9:1.3:10W-40:200/225::1.7 ER250E-2019:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::SILMAR9B9:1.3:10W-40:200/225::1.7">
 <a href="z250/"><small>Kawasaki</small><strong>Z250</strong>
-<span>ER250E</span><em>オイルフィルター・チェーン・プラグ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Z400 ゼット400 z400" data-variants="ER400D-2022:オイルフィルター:チェーン:プラグ::67927:520-106::LMAR9G: ER400D-2021:オイルフィルター:チェーン:プラグ::67927:520-106::LMAR9G: ER400D-2020:オイルフィルター:チェーン:プラグ::67927:520-106::LMAR9G: ER400D-2019:オイルフィルター:チェーン:プラグ::67927:520-106::LMAR9G:">
+<span>ER250E</span><em>オイルフィルター・チェーン・プラグ・オイル量・粘度・空気圧</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Z400 ゼット400 z400" data-variants="ER400D-2022:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::LMAR9G:1.6:10W-40:200/225::2.0 ER400D-2021:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::LMAR9G:1.6:10W-40:200/225::2.0 ER400D-2020:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::LMAR9G:1.6:10W-40:200/225::2.0 ER400D-2019:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-106::LMAR9G:1.6:10W-40:200/225::2.0">
 <a href="z400/"><small>Kawasaki</small><strong>Z400</strong>
-<span>ER400D</span><em>オイルフィルター・チェーン・プラグ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Z650RS ゼット650RS z650rs" data-variants="ER650M-2022:バッテリー:オイルフィルター:チェーン:プラグ:DYTZ10S:67927:520-114::CR9EIA-9:">
+<span>ER400D</span><em>オイルフィルター・チェーン・プラグ・オイル量・粘度・空気圧</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Z650RS ゼット650RS z650rs" data-variants="ER650M-2022:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTZ10S:67927:520-114::CR9EIA-9:1.6:10W-40:225/250::1.8">
 <a href="z650rs/"><small>Kawasaki</small><strong>Z650RS</strong>
-<span>ER650M</span><em>バッテリー・オイルフィルター・チェーン・プラグ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Z900RS ゼット900RS z900rs" data-variants="ZR900N-2022:チェーン:プラグ:::525-114::CR9EIA-9: ZR900E-2022:オイルフィルター:チェーン:プラグ::67927:525-114::CR9EIA-9: ZR900C-2022:バッテリー:オイルフィルター:チェーン:プラグ:DYTX9-BS:67927:525-114::CR9EIA-9: ZR900E-2021:オイルフィルター:チェーン:プラグ::67927:525-114::CR9EIA-9: ZR900C-2021:バッテリー:オイルフィルター:チェーン:プラグ:DYTX9-BS:67927:525-114::CR9EIA-9: ZR900E-2020:オイルフィルター:チェーン:プラグ::67927:525-114::CR9EIA-9: ZR900C-2020:バッテリー:オイルフィルター:チェーン:プラグ:DYTX9-BS:67927:525-114::CR9EIA-9: ZR900E-2019:オイルフィルター:チェーン:プラグ::67927:525-114::CR9EIA-9: ZR900C-2019:バッテリー:オイルフィルター:チェーン:プラグ:DYTX9-BS:67927:525-114::CR9EIA-9: ZR900E-2018:オイルフィルター:チェーン:プラグ::67927:525-114::CR9EIA-9: ZR900C-2018:バッテリー:オイルフィルター:チェーン:プラグ:DYTX9-BS:67927:525-114::CR9EIA-9:">
+<span>ER650M</span><em>バッテリー・オイルフィルター・チェーン・プラグ・オイル量・粘度・空気圧</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Z900RS ゼット900RS z900rs" data-variants="ZR900N-2022:チェーン:プラグ:オイル量:粘度:空気圧:::525-114::CR9EIA-9:3.3:10W-40:250/290::3.8 ZR900E-2022:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:525-114::CR9EIA-9:3.3:10W-40:250/290::3.8 ZR900C-2022:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX9-BS:67927:525-114::CR9EIA-9:3.3:10W-40:250/290::3.8 ZR900E-2021:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:525-114::CR9EIA-9:3.3:10W-40:250/290::3.8 ZR900C-2021:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX9-BS:67927:525-114::CR9EIA-9:3.3:10W-40:250/290::3.8 ZR900E-2020:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:525-114::CR9EIA-9:3.3:10W-40:250/290::3.8 ZR900C-2020:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX9-BS:67927:525-114::CR9EIA-9:3.3:10W-40:250/290::3.8 ZR900E-2019:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:525-114::CR9EIA-9:3.3:10W-40:250/290::3.8 ZR900C-2019:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX9-BS:67927:525-114::CR9EIA-9:3.3:10W-40:250/290::3.8 ZR900E-2018:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:525-114::CR9EIA-9:3.3:10W-40:250/290::3.8 ZR900C-2018:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX9-BS:67927:525-114::CR9EIA-9:3.3:10W-40:250/290::3.8">
 <a href="z900rs/"><small>Kawasaki</small><strong>Z900RS</strong>
-<span>ZR900N / ZR900E / ZR900C</span><em>バッテリー・オイルフィルター・チェーン・プラグ</em></a></li><li data-make="Honda" data-search="Honda ホンダ 400X 400X 400x" data-variants="8BL-NC56-2021:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:110/80R19M/C59H:-:160/60R17M/C69H 2BL-NC56-2020:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:110/80R19M/C59H:-:160/60R17M/C69H 2BL-NC56-2019:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:110/80R19M/C59H:-:160/60R17M/C69H 2BL-NC47-2018:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:520-114:120/70ZR17M/C（58W）:-:160/60ZR17M/C（69W） 2BL-NC47-2017:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:520-114:120/70ZR17M/C(58W):-:160/60ZR17M/C(69W)">
+<span>ZR900N / ZR900E / ZR900C</span><em>バッテリー・オイルフィルター・チェーン・プラグ・オイル量・粘度・空気圧</em></a></li><li data-make="Honda" data-search="Honda ホンダ 400X 400X 400x" data-variants="8BL-NC56-2021:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:110/80R19M/C59H:-::::160/60R17M/C69H: 2BL-NC56-2020:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:110/80R19M/C59H:-::::160/60R17M/C69H: 2BL-NC56-2019:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:110/80R19M/C59H:-::::160/60R17M/C69H: 2BL-NC47-2018:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:520-114:120/70ZR17M/C（58W）:-::::160/60ZR17M/C（69W）: 2BL-NC47-2017:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:520-114:120/70ZR17M/C(58W):-::::160/60ZR17M/C(69W):">
 <a href="400x/"><small>Honda</small><strong>400X</strong>
-<span>8BL-NC56 / 2BL-NC56 / 2BL-NC47</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CBR400R シービーアール400R cbr400r" data-variants="8BL-NC65-2024:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:120/70ZR17M/C（58W）:-:160/60ZR17M/C（69W） 8BL-NC56-2021:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:120/70R17M/C58W:-:160/60R17M/C69W 2BL-NC56-2020:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:120/70ZR17M/C58W:-:160/60ZR17M/C69W 2BL-NC56-2019:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:120/70ZR17M/C(58W):-:160/60ZR17M/C(69W) 2BL-NC47-2018:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:520-114:120/70ZR17M/C（58W）:-:160/60ZR17M/C（69W） 2BL-NC47-2017:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:520-114:120/70ZR17M/C(58W):-:160/60ZR17M/C(69W)">
+<span>8BL-NC56 / 2BL-NC56 / 2BL-NC47</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CBR400R シービーアール400R cbr400r" data-variants="8BL-NC65-2024:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:120/70ZR17M/C（58W）:-::::160/60ZR17M/C（69W）: 8BL-NC56-2021:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:120/70R17M/C58W:-::::160/60R17M/C69W: 2BL-NC56-2020:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:120/70ZR17M/C58W:-::::160/60ZR17M/C69W: 2BL-NC56-2019:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-114:120/70ZR17M/C(58W):-::::160/60ZR17M/C(69W): 2BL-NC47-2018:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:520-114:120/70ZR17M/C（58W）:-::::160/60ZR17M/C（69W）: 2BL-NC47-2017:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:520-114:120/70ZR17M/C(58W):-::::160/60ZR17M/C(69W):">
 <a href="cbr400r/"><small>Honda</small><strong>CBR400R</strong>
-<span>8BL-NC65 / 8BL-NC56 / 2BL-NC56 / 2BL-NC47</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB250R シービー250R cb250r" data-variants="8BK-MC52-2022:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67934:520-108:110/70R17M/C54H:-:150/60R17M/C66H 2BK-MC52-2019:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67934:520-108:110/70R17M/C54H:-:150/60R17M/C66H 2BK-MC52-2018:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67934:520-108:110/70R17M/C54H:-:150/60R17M/C66H">
+<span>8BL-NC65 / 8BL-NC56 / 2BL-NC56 / 2BL-NC47</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB250R シービー250R cb250r" data-variants="8BK-MC52-2022:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67934:520-108:110/70R17M/C54H:-::::150/60R17M/C66H: 2BK-MC52-2019:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67934:520-108:110/70R17M/C54H:-::::150/60R17M/C66H: 2BK-MC52-2018:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67934:520-108:110/70R17M/C54H:-::::150/60R17M/C66H:">
 <a href="cb250r/"><small>Honda</small><strong>CB250R</strong>
-<span>8BK-MC52 / 2BK-MC52</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB650R シービー650R cb650r" data-variants="8BL-RH17-2024:バッテリー:チェーン:タイヤ:DYTZ10S::525-118:120/70ZR17M/C（58W）:-:180/55ZR17M/C（73W） 8BL-RH03-2023:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:525-118:120/70ZR17M/C（58W）:-:180/55ZR17M/C（73W） 2BL-RH03-2020:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:525-118:120/70ZR17M/C（58W）:-:180/55ZR17M/C（73W） 2BL-RH03-2019:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:525-118:120/70ZR17M/C(58W):-:180/55ZR17M/C(73W)">
+<span>8BK-MC52 / 2BK-MC52</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB650R シービー650R cb650r" data-variants="8BL-RH17-2024:バッテリー:チェーン:タイヤ:DYTZ10S::525-118:120/70ZR17M/C（58W）:-::::180/55ZR17M/C（73W）: 8BL-RH03-2023:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:525-118:120/70ZR17M/C（58W）:-::::180/55ZR17M/C（73W）: 2BL-RH03-2020:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:525-118:120/70ZR17M/C（58W）:-::::180/55ZR17M/C（73W）: 2BL-RH03-2019:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:525-118:120/70ZR17M/C(58W):-::::180/55ZR17M/C(73W):">
 <a href="cb650r/"><small>Honda</small><strong>CB650R</strong>
-<span>8BL-RH17 / 8BL-RH03 / 2BL-RH03</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CBR650R シービーアール650R cbr650r" data-variants="8BL-RH17-2024:バッテリー:チェーン:タイヤ:DYTZ10S::525-118:120/70ZR17M/C（58W）:-:180/55ZR17M/C（73W） 8BL-RH03-2023:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:525-118:120/70ZR17M/C（58W）:-:180/55ZR17M/C（73W） 2BL-RH03-2020:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:525-118:120/70ZR17M/C（58W）:-:180/55ZR17M/C（73W） 2BL-RH03-2019:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:525-118:120/70ZR17M/C(58W):-:180/55ZR17M/C(73W)">
+<span>8BL-RH17 / 8BL-RH03 / 2BL-RH03</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CBR650R シービーアール650R cbr650r" data-variants="8BL-RH17-2024:バッテリー:チェーン:タイヤ:DYTZ10S::525-118:120/70ZR17M/C（58W）:-::::180/55ZR17M/C（73W）: 8BL-RH03-2023:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:525-118:120/70ZR17M/C（58W）:-::::180/55ZR17M/C（73W）: 2BL-RH03-2020:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:525-118:120/70ZR17M/C（58W）:-::::180/55ZR17M/C（73W）: 2BL-RH03-2019:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ10S:67926:525-118:120/70ZR17M/C(58W):-::::180/55ZR17M/C(73W):">
 <a href="cbr650r/"><small>Honda</small><strong>CBR650R</strong>
-<span>8BL-RH17 / 8BL-RH03 / 2BL-RH03</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CL250 シーエル250 cl250" data-variants="8BK-MC57-2023:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67934:520-110:110/80R19M/C59H:-:150/70R17M/C69H">
+<span>8BL-RH17 / 8BL-RH03 / 2BL-RH03</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CL250 シーエル250 cl250" data-variants="8BK-MC57-2023:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67934:520-110:110/80R19M/C59H:-::::150/70R17M/C69H:">
 <a href="cl250/"><small>Honda</small><strong>CL250</strong>
-<span>8BK-MC57</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CRF250L シーアールエフ250L crf250l" data-variants="8BK-MD47-2023:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67934:520-106:80/100-21M/C51P:-:120/80-18M/C62P 2BK-MD47-2020:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67934:520-106:80/100-21M/C51P:-:120/80-18M/C62P">
+<span>8BK-MC57</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CRF250L シーアールエフ250L crf250l" data-variants="8BK-MD47-2023:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67934:520-106:80/100-21M/C51P:-::::120/80-18M/C62P: 2BK-MD47-2020:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67934:520-106:80/100-21M/C51P:-::::120/80-18M/C62P:">
 <a href="crf250l/"><small>Honda</small><strong>CRF250L</strong>
-<span>8BK-MD47 / 2BK-MD47</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ GB350C ジービー350C gb350c" data-variants="8BL-NC64-2024:バッテリー:オイルフィルター:タイヤ:DYTZ7S:25124::100/90-19M/C57H:-:130/70-18M/C63H">
+<span>8BK-MD47 / 2BK-MD47</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ GB350C ジービー350C gb350c" data-variants="8BL-NC64-2024:バッテリー:オイルフィルター:タイヤ:DYTZ7S:25124::100/90-19M/C57H:-::::130/70-18M/C63H:">
 <a href="gb350c/"><small>Honda</small><strong>GB350 C</strong>
-<span>8BL-NC64</span><em>バッテリー・オイルフィルター・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ レブル500 Rebel500 rebel500" data-variants="8BL-PC60-2022:バッテリー:オイルフィルター:タイヤ:DYTZ8V:67926::130/90-16M/C67H:-:150/80-16M/C71H 2BL-PC60-2020:バッテリー:オイルフィルター:タイヤ:DYTZ8V:67926::130/90-16M/C67H:-:150/80-16M/C71H 2BL-PC60-2019:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-112:130/90-16M/C67H:-:150/80-16M/C71H 2BL-PC60-2017:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-112:130/90-16M/C67H:-:150/80-16M/C71H">
+<span>8BL-NC64</span><em>バッテリー・オイルフィルター・タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ レブル500 Rebel500 rebel500" data-variants="8BL-PC60-2022:バッテリー:オイルフィルター:タイヤ:DYTZ8V:67926::130/90-16M/C67H:-::::150/80-16M/C71H: 2BL-PC60-2020:バッテリー:オイルフィルター:タイヤ:DYTZ8V:67926::130/90-16M/C67H:-::::150/80-16M/C71H: 2BL-PC60-2019:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-112:130/90-16M/C67H:-::::150/80-16M/C71H: 2BL-PC60-2017:バッテリー:オイルフィルター:チェーン:タイヤ:DYTZ8V:67926:520-112:130/90-16M/C67H:-::::150/80-16M/C71H:">
 <a href="rebel500/"><small>Honda</small><strong>レブル500</strong>
-<span>8BL-PC60 / 2BL-PC60</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Ninja650 ニンジャ650 ninja650" data-variants="EX650M-2022:オイルフィルター:チェーン:プラグ::67927:520-114::CR9EIA-9: EX650M-2021:オイルフィルター:チェーン:プラグ::67927:520-114::CR9EIA-9: EX650M-2020:オイルフィルター:チェーン:プラグ::67927:520-114::CR9EIA-9:">
+<span>8BL-PC60 / 2BL-PC60</span><em>バッテリー・オイルフィルター・チェーン・タイヤ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Ninja650 ニンジャ650 ninja650" data-variants="EX650M-2022:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-114::CR9EIA-9:1.6:10W-40:225/250::1.8 EX650M-2021:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-114::CR9EIA-9:1.6:10W-40:225/250::1.8 EX650M-2020:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-114::CR9EIA-9:1.6:10W-40:225/250::1.8">
 <a href="ninja650/"><small>Kawasaki</small><strong>Ninja 650</strong>
-<span>EX650M</span><em>オイルフィルター・チェーン・プラグ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ NinjaZX-25R ニンジャZX-25R ninjazx25r" data-variants="ZX250G-2022:プラグ:::::LMAR9G: ZX250E-2022:バッテリー:オイルフィルター:チェーン:プラグ:DYTX7A-BS:67927:520-116::LMAR9G: ZX250G-2021:プラグ:::::LMAR9G: ZX250E-2021:バッテリー:オイルフィルター:チェーン:プラグ:DYTX7A-BS:67927:520-116::LMAR9G:">
+<span>EX650M</span><em>オイルフィルター・チェーン・プラグ・オイル量・粘度・空気圧</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ NinjaZX-25R ニンジャZX-25R ninjazx25r" data-variants="ZX250G-2022:プラグ:オイル量:粘度:空気圧:::::LMAR9G:2.2:10W-40:200/225::2.5 ZX250E-2022:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX7A-BS:67927:520-116::LMAR9G:2.2:10W-40:200/225::2.5 ZX250G-2021:プラグ:オイル量:粘度:空気圧:::::LMAR9G:2.2:10W-40:200/225::2.5 ZX250E-2021:バッテリー:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧:DYTX7A-BS:67927:520-116::LMAR9G:2.2:10W-40:200/225::2.5">
 <a href="ninjazx25r/"><small>Kawasaki</small><strong>Ninja ZX-25R</strong>
-<span>ZX250G / ZX250E</span><em>バッテリー・オイルフィルター・チェーン・プラグ</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Z650 ゼット650 z650" data-variants="ER650K-2022:オイルフィルター:チェーン:プラグ::67927:520-114::CR9EIA-9: ER650K-2020:オイルフィルター:チェーン:プラグ::67927:520-114::CR9EIA-9:">
+<span>ZX250G / ZX250E</span><em>バッテリー・オイルフィルター・チェーン・プラグ・オイル量・粘度・空気圧</em></a></li><li data-make="Kawasaki" data-search="Kawasaki カワサキ Z650 ゼット650 z650" data-variants="ER650K-2022:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-114::CR9EIA-9:1.6:10W-40:225/250::1.8 ER650K-2020:オイルフィルター:チェーン:プラグ:オイル量:粘度:空気圧::67927:520-114::CR9EIA-9:1.6:10W-40:225/250::1.8">
 <a href="z650/"><small>Kawasaki</small><strong>Z650</strong>
-<span>ER650K</span><em>オイルフィルター・チェーン・プラグ</em></a></li><li data-make="Yamaha" data-search="Yamaha ヤマハ YZF-R25 ワイゼットエフR25 yzfr25" data-variants="RG74J-2023:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-: RG74J-2022:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-: RG43J-2021:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-: RG43J-2020:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-: RG43J-2019:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-: RG43J-2018:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-:">
+<span>ER650K</span><em>オイルフィルター・チェーン・プラグ・オイル量・粘度・空気圧</em></a></li><li data-make="Yamaha" data-search="Yamaha ヤマハ YZF-R25 ワイゼットエフR25 yzfr25" data-variants="RG74J-2023:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-::::: RG74J-2022:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-::::: RG43J-2021:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-::::: RG43J-2020:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-::::: RG43J-2019:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-::::: RG43J-2018:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-:::::">
 <a href="yzfr25/"><small>Yamaha</small><strong>YZF-R25</strong>
-<span>RG74J / RG43J</span><em>バッテリー・オイルフィルター・チェーン</em></a></li><li data-make="Yamaha" data-search="Yamaha ヤマハ MT-25 エムティー25 mt25" data-variants="RG74J-2024:バッテリー:チェーン:DYTZ8V::520-112::-: RG74J-2022:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-: RG43J-2021:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-: RG43J-2020:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-:">
+<span>RG74J / RG43J</span><em>バッテリー・オイルフィルター・チェーン</em></a></li><li data-make="Yamaha" data-search="Yamaha ヤマハ MT-25 エムティー25 mt25" data-variants="RG74J-2024:バッテリー:チェーン:DYTZ8V::520-112::-::::: RG74J-2022:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-::::: RG43J-2021:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-::::: RG43J-2020:バッテリー:オイルフィルター:チェーン:DYTZ8V:67926:520-112::-:::::">
 <a href="mt25/"><small>Yamaha</small><strong>MT-25</strong>
-<span>RG74J / RG43J</span><em>バッテリー・オイルフィルター・チェーン</em></a></li><li data-make="Yamaha" data-search="Yamaha ヤマハ セロー250 SEROW250 serow250" data-variants="DG17J-2017:バッテリー:チェーン:DYTZ7S::428-128::-: DG17J-2016:バッテリー:チェーン:DYTZ7S::428-128::-:">
+<span>RG74J / RG43J</span><em>バッテリー・オイルフィルター・チェーン</em></a></li><li data-make="Yamaha" data-search="Yamaha ヤマハ セロー250 SEROW250 serow250" data-variants="DG17J-2017:バッテリー:チェーン:DYTZ7S::428-128::-::::: DG17J-2016:バッテリー:チェーン:DYTZ7S::428-128::-:::::">
 <a href="serow250/"><small>Yamaha</small><strong>セロー250</strong>
-<span>DG17J</span><em>バッテリー・チェーン</em></a></li><li data-make="Yamaha" data-search="Yamaha ヤマハ XSR900 エックスエスアール900 xsr900" data-variants="RN46J-2016:バッテリー:オイルフィルター:DYTZ10S:67926:::-:">
+<span>DG17J</span><em>バッテリー・チェーン</em></a></li><li data-make="Yamaha" data-search="Yamaha ヤマハ XSR900 エックスエスアール900 xsr900" data-variants="RN46J-2016:バッテリー:オイルフィルター:DYTZ10S:67926:::-:::::">
 <a href="xsr900/"><small>Yamaha</small><strong>XSR900</strong>
-<span>RN46J</span><em>バッテリー・オイルフィルター</em></a></li><li data-make="Suzuki" data-search="Suzuki スズキ GSX250R ジーエスエックス250R gsx250r" data-variants="DN12B-2024:バッテリー:オイルフィルター:DYTX9-BS:12189:::-: DN12B-2023:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-: DN11A-2020:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-: DN11A-2019:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-: DN11A-2018:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-: DN11A-2017:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-:">
+<span>RN46J</span><em>バッテリー・オイルフィルター</em></a></li><li data-make="Suzuki" data-search="Suzuki スズキ GSX250R ジーエスエックス250R gsx250r" data-variants="DN12B-2024:バッテリー:オイルフィルター:DYTX9-BS:12189:::-::::: DN12B-2023:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-::::: DN11A-2020:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-::::: DN11A-2019:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-::::: DN11A-2018:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-::::: DN11A-2017:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-:::::">
 <a href="gsx250r/"><small>Suzuki</small><strong>GSX250R</strong>
-<span>DN12B / DN11A</span><em>バッテリー・オイルフィルター・チェーン</em></a></li><li data-make="Suzuki" data-search="Suzuki スズキ GSX-S125 ジーエスエックスS125 gsxs125" data-variants="DL32B-2021:バッテリー:オイルフィルター:チェーン:DYTX5L-BS:67940:428-122::-: DL32B-2020:バッテリー:オイルフィルター:チェーン:DYTX5L-BS:67940:428-122::-:">
+<span>DN12B / DN11A</span><em>バッテリー・オイルフィルター・チェーン</em></a></li><li data-make="Suzuki" data-search="Suzuki スズキ GSX-S125 ジーエスエックスS125 gsxs125" data-variants="DL32B-2021:バッテリー:オイルフィルター:チェーン:DYTX5L-BS:67940:428-122::-::::: DL32B-2020:バッテリー:オイルフィルター:チェーン:DYTX5L-BS:67940:428-122::-:::::">
 <a href="gsxs125/"><small>Suzuki</small><strong>GSX-S125</strong>
-<span>DL32B</span><em>バッテリー・オイルフィルター・チェーン</em></a></li><li data-make="Suzuki" data-search="Suzuki スズキ ジクサー150 GIXXER150 gixxer150" data-variants="ED13N-2021:バッテリー:オイルフィルター:チェーン:DYTX7L-BS:67940:428-132::-: ED13N-2020:バッテリー:オイルフィルター:チェーン:DYTX7L-BS:67940:428-132::-:">
+<span>DL32B</span><em>バッテリー・オイルフィルター・チェーン</em></a></li><li data-make="Suzuki" data-search="Suzuki スズキ ジクサー150 GIXXER150 gixxer150" data-variants="ED13N-2021:バッテリー:オイルフィルター:チェーン:DYTX7L-BS:67940:428-132::-::::: ED13N-2020:バッテリー:オイルフィルター:チェーン:DYTX7L-BS:67940:428-132::-:::::">
 <a href="gixxer150/"><small>Suzuki</small><strong>ジクサー150</strong>
-<span>ED13N</span><em>バッテリー・オイルフィルター・チェーン</em></a></li><li data-make="Suzuki" data-search="Suzuki スズキ Vストローム250 V-Strom250 vstrom250" data-variants="DS12E-2024:オイルフィルター:チェーン::12189:520-116::-: DS12E-2023:オイルフィルター:チェーン::12189:520-116::-: DS11A-2019:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-: DS11A-2018:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-: DS11A-2017:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-:">
+<span>ED13N</span><em>バッテリー・オイルフィルター・チェーン</em></a></li><li data-make="Suzuki" data-search="Suzuki スズキ Vストローム250 V-Strom250 vstrom250" data-variants="DS12E-2024:オイルフィルター:チェーン::12189:520-116::-::::: DS12E-2023:オイルフィルター:チェーン::12189:520-116::-::::: DS11A-2019:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-::::: DS11A-2018:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-::::: DS11A-2017:バッテリー:オイルフィルター:チェーン:DYTX9-BS:12189:520-116::-:::::">
 <a href="vstrom250/"><small>Suzuki</small><strong>Vストローム250</strong>
-<span>DS12E / DS11A</span><em>バッテリー・オイルフィルター・チェーン</em></a></li></ul>
+<span>DS12E / DS11A</span><em>バッテリー・オイルフィルター・チェーン</em></a></li><li data-make="Honda" data-search="Honda ホンダ ADV150 ADV150 adv150" data-variants="2BK-KF38-2021:タイヤ::::110/80-14M/C53P:-::::130/70-13M/C57P:">
+<a href="adv150/"><small>Honda</small><strong>ADV150</strong>
+<span>2BK-KF38</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ ADV160 ADV160 adv160" data-variants="8BK-KF54-2026:タイヤ::::110/80-14M/C53P:-::::130/70-13M/C57P:">
+<a href="adv160/"><small>Honda</small><strong>ADV160</strong>
+<span>8BK-KF54</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB1000HORNET CB1000HORNET cb1000hornet" data-variants="8BL-SC86-2024:タイヤ::::120/70ZR17M/C(58W):-::::180/55ZR17M/C(73W):">
+<a href="cb1000hornet/"><small>Honda</small><strong>CB1000 HORNET</strong>
+<span>8BL-SC86</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB1000F CB1000F cb1000f" data-variants="8BL-SC94-2025:タイヤ::::120/70ZR17M/C(58W):-::::180/55ZR17M/C(73W):">
+<a href="cb1000f/"><small>Honda</small><strong>CB1000F</strong>
+<span>8BL-SC94</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB1000R CB1000R cb1000r" data-variants="8BL-SC80-2022:タイヤ::::120/70ZR17M/C(58W):-::::190/55ZR17M/C(75W):">
+<a href="cb1000r/"><small>Honda</small><strong>CB1000R</strong>
+<span>8BL-SC80</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB1100 CB1100 cb1100" data-variants="2BL-SC65-2018:タイヤ::::110/80R18M/C58V:-::::140/70R18M/C67V:">
+<a href="cb1100/"><small>Honda</small><strong>CB1100</strong>
+<span>2BL-SC65</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB1100EX CB1100EX cb1100ex" data-variants="EBL-SC65-2015:タイヤ::::110/80R18M/C58V:-::::140/70R18M/C67V:">
+<a href="cb1100ex/"><small>Honda</small><strong>CB1100 EX</strong>
+<span>EBL-SC65</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB1100RS CB1100RS cb1100rs" data-variants="2BL-SC65-2017:タイヤ::::120/70ZR17M/C(58W):-::::180/55ZR17M/C(73W):">
+<a href="cb1100rs/"><small>Honda</small><strong>CB1100 RS</strong>
+<span>2BL-SC65</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB125R CB125R cb125r" data-variants="8BJ-JC91-2024:タイヤ::::110/70R17M/C54H:-::::150/60R17M/C66H:">
+<a href="cb125r/"><small>Honda</small><strong>CB125R</strong>
+<span>8BJ-JC91</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB1300SUPERBOLD’OR CB1300SB cb1300superboldor" data-variants="8BL-SC54-2022:タイヤ::::120/70ZR17M/C(58W):-::::180/55ZR17M/C(73W):">
+<a href="cb1300superboldor/"><small>Honda</small><strong>CB1300 SUPER BOL D’OR</strong>
+<span>8BL-SC54</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB1300SUPERFOUR CB1300SF cb1300superfour" data-variants="8BL-SC54-2022:タイヤ::::120/70ZR17M/C(58W):-::::180/55ZR17M/C(73W):">
+<a href="cb1300superfour/"><small>Honda</small><strong>CB1300 SUPER FOUR</strong>
+<span>8BL-SC54</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB250F CB250F cb250f" data-variants="JBK-MC43-2017:タイヤ::::110/70-17M/C54S:-::::140/70-17M/C66S:">
+<a href="cb250f/"><small>Honda</small><strong>CB250F</strong>
+<span>JBK-MC43</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB400SUPERBOLD’OR CB400SB cb400superboldor" data-variants="EBL-NC42-2016:タイヤ::::120/60ZR17M/C(55W):-::::160/60ZR17M/C(69W):">
+<a href="cb400superboldor/"><small>Honda</small><strong>CB400 SUPER BOL D’OR</strong>
+<span>EBL-NC42</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB400SUPERFOUR CB400SF cb400superfour" data-variants="EBL-NC42-2016:タイヤ::::120/60ZR17M/C(55W):-::::160/60ZR17M/C(69W):">
+<a href="cb400superfour/"><small>Honda</small><strong>CB400 SUPER FOUR</strong>
+<span>EBL-NC42</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB400F CB400F cb400f" data-variants="EBL-NC47-2013:タイヤ::::120/70ZR17M/C(58W):-::::160/60ZR17M/C(69W):">
+<a href="cb400f/"><small>Honda</small><strong>CB400F</strong>
+<span>EBL-NC47</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB650F CB650F cb650f" data-variants="2BL-RC83-2017:タイヤ::::120/70ZR17M/C(58W):-::::180/55ZR17M/C(73W):">
+<a href="cb650f/"><small>Honda</small><strong>CB650F</strong>
+<span>2BL-RC83</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CB750HORNET ホーネット750 cb750hornet" data-variants="8BL-RH24-2025:タイヤ::::120/70ZR17M/C(58W):-::::160/60ZR17M/C(69W):">
+<a href="cb750hornet/"><small>Honda</small><strong>CB750 HORNET</strong>
+<span>8BL-RH24</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CBR1000RR CBR1000RR cbr1000rr" data-variants="2BL-SC77-2018:タイヤ::::120/70ZR17M/C(58W):-::::190/50ZR17M/C(73W):">
+<a href="cbr1000rr/"><small>Honda</small><strong>CBR1000RR</strong>
+<span>2BL-SC77</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CBR125R CBR125R cbr125r" data-variants="EBJ-JC50-2013:タイヤ::::100/80-17M/C52P:-::::130/70-17M/C62S:">
+<a href="cbr125r/"><small>Honda</small><strong>CBR125R</strong>
+<span>EBJ-JC50</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CBR250R CBR250R cbr250r" data-variants="JBK-MC41-2017:タイヤ::::110/70-17M/C54S:-::::140/70-17M/C66S:">
+<a href="cbr250r/"><small>Honda</small><strong>CBR250R</strong>
+<span>JBK-MC41</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CBR600RR CBR600RR cbr600rr" data-variants="8BL-PC40-2023:タイヤ::::120/70ZR17M/C(58W):-::::180/55ZR17M/C(73W):">
+<a href="cbr600rr/"><small>Honda</small><strong>CBR600RR</strong>
+<span>8BL-PC40</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CBR650F CBR650F cbr650f" data-variants="2BL-RC83-2017:タイヤ::::120/70ZR17M/C(58W):-::::180/55ZR17M/C(73W):">
+<a href="cbr650f/"><small>Honda</small><strong>CBR650F</strong>
+<span>2BL-RC83</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CL500 CL500 cl500" data-variants="8BL-PC68-2025:タイヤ::::110/80R19M/C59H:-::::150/70R17M/C69H:">
+<a href="cl500/"><small>Honda</small><strong>CL500</strong>
+<span>8BL-PC68</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CRF1000LAfricaTwin CRF1000LAfricaTwin crf1000lafricatwin" data-variants="2BL-SD04-2018:タイヤ::::90/90-21M/C54H(チューブタイプ):-::::150/70R18M/C70H(チューブタイプ):">
+<a href="crf1000lafricatwin/"><small>Honda</small><strong>CRF1000L Africa Twin</strong>
+<span>2BL-SD04</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CRF1100LAfricaTwin CRF1100LAfricaTwin crf1100lafricatwin" data-variants="8BL-SD10-2022:タイヤ::::90/90-21M/C54H:-::::150/70R18M/C70H:">
+<a href="crf1100lafricatwin/"><small>Honda</small><strong>CRF1100L Africa Twin</strong>
+<span>8BL-SD10</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CRF250RALLY CRF250ラリー crf250rally" data-variants="8BK-MD47-2025:タイヤ::::80/100-21M/C51P:-::::120/80-18M/C62P:">
+<a href="crf250rally/"><small>Honda</small><strong>CRF250 RALLY</strong>
+<span>8BK-MD47</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CRF250M CRF250M crf250m" data-variants="2BK-MD44-2017:タイヤ::::110/70-17M/C54S:-::::130/70-17M/C62S:">
+<a href="crf250m/"><small>Honda</small><strong>CRF250M</strong>
+<span>2BK-MD44</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CRF450L CRF450L crf450l" data-variants="2BL-PD11-2018:タイヤ::::80/100-21M/C(51P):-::::120/80-18M/C(62P):">
+<a href="crf450l/"><small>Honda</small><strong>CRF450L</strong>
+<span>2BL-PD11</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CTX1300 CTX1300 ctx1300" data-variants="EBL-SC74-2014:タイヤ::::130/70R18M/C63V:-::::200/50R17M/C75V:">
+<a href="ctx1300/"><small>Honda</small><strong>CTX1300</strong>
+<span>EBL-SC74</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CTX700 CTX700 ctx700" data-variants="EBL-RC69-2013:タイヤ::::120/70ZR17M/C(58W):-::::160/60ZR17M/C(69W):">
+<a href="ctx700/"><small>Honda</small><strong>CTX700</strong>
+<span>EBL-RC69</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ CTX700N CTX700N ctx700n" data-variants="EBL-RC68-2013:タイヤ::::120/70ZR17M/C(58W):-::::160/60ZR17M/C(69W):">
+<a href="ctx700n/"><small>Honda</small><strong>CTX700N</strong>
+<span>EBL-RC68</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ Dio110 ディオ110 dio110" data-variants="2BJ-JK03-2022:タイヤ::::80/90-14M/C40P:-::::90/90-14M/C46P:">
+<a href="dio110/"><small>Honda</small><strong>Dio110</strong>
+<span>2BJ-JK03</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ Dunk Dunk dunk" data-variants="2BH-AF78-2017:タイヤ::::90/90-1050J:-::::90/90-1050J:">
+<a href="dunk/"><small>Honda</small><strong>Dunk</strong>
+<span>2BH-AF78</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ GoldWing ゴールドウイング goldwing" data-variants="2BL-SC79-2021:タイヤ::::130/70R18M/C63H:-::::200/55R16M/C77H:">
+<a href="goldwing/"><small>Honda</small><strong>Gold Wing</strong>
+<span>2BL-SC79</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ NC700S NC700S nc700s" data-variants="EBL-RC61-2012:タイヤ::::120/70ZR17M/C(58W):-::::160/60ZR17M/C(69W):">
+<a href="nc700s/"><small>Honda</small><strong>NC700S</strong>
+<span>EBL-RC61</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ NC700X NC700X nc700x" data-variants="EBL-RC63-2012:タイヤ::::120/70ZR17M/C(58W):-::::160/60ZR17M/C(69W):">
+<a href="nc700x/"><small>Honda</small><strong>NC700X</strong>
+<span>EBL-RC63</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ NC750S NC750S nc750s" data-variants="2BL-RC88-2018:タイヤ::::120/70ZR17M/C(58W):-::::160/60ZR17M/C(69W):">
+<a href="nc750s/"><small>Honda</small><strong>NC750S</strong>
+<span>2BL-RC88</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ NC750X NC750X nc750x" data-variants="8BL-RH23-2025:タイヤ::::120/70ZR17M/C(58W):-::::160/60ZR17M/C(69W):">
+<a href="nc750x/"><small>Honda</small><strong>NC750X</strong>
+<span>8BL-RH23</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ NM4-01 NM4-01 nm401" data-variants="2BL-RC82-2016:タイヤ::::120/70ZR18M/C(59W):-::::200/50ZR17M/C(75W):">
+<a href="nm401/"><small>Honda</small><strong>NM4-01</strong>
+<span>2BL-RC82</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ NT1100 NT1100 nt1100" data-variants="8BL-SC90-2024:タイヤ::::120/70ZR17M/C(58W):-::::180/55ZR17M/C(73W):">
+<a href="nt1100/"><small>Honda</small><strong>NT1100</strong>
+<span>8BL-SC90</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ NX400 NX400 nx400" data-variants="8BL-NC65-2024:タイヤ::::110/80R19M/C59H:-::::160/60R17M/C69H:">
+<a href="nx400/"><small>Honda</small><strong>NX400</strong>
+<span>8BL-NC65</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ PCX150 PCX150 pcx150" data-variants="JBK-KF18-2017:タイヤ::::90/90-14M/C46P:-::::100/90-14M/C51P:">
+<a href="pcx150/"><small>Honda</small><strong>PCX150</strong>
+<span>JBK-KF18</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ Rebel1100 レブル1100 rebel1100" data-variants="8BL-SC87-2025:タイヤ::::130/70B18M/C63H:-::::180/65B16M/C81H:">
+<a href="rebel1100/"><small>Honda</small><strong>Rebel 1100</strong>
+<span>8BL-SC87</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ Shmode Shmode shmode" data-variants="EBJ-JF51-2013:タイヤ::::80/90-16M/C43P:-::::100/90-14M/C51P:">
+<a href="shmode/"><small>Honda</small><strong>Sh mode</strong>
+<span>EBJ-JF51</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ VFR1200F VFR1200F vfr1200f" data-variants="EBL-SC63-2012:タイヤ::::120/70ZR17M/C(58W):-::::190/55ZR17M/C(75W):">
+<a href="vfr1200f/"><small>Honda</small><strong>VFR1200F</strong>
+<span>EBL-SC63</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ VFR800F VFR800F vfr800f" data-variants="2BL-RC79-2018:タイヤ::::120/70ZR17M/C(58W):-::::180/55ZR17M/C(73W):">
+<a href="vfr800f/"><small>Honda</small><strong>VFR800F</strong>
+<span>2BL-RC79</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ VFR800X VFR800X vfr800x" data-variants="EBL-RC80-2014:タイヤ::::120/70R17M/C58V:-::::180/55R17M/C73V:">
+<a href="vfr800x/"><small>Honda</small><strong>VFR800X</strong>
+<span>EBL-RC80</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ VTR VTR vtr" data-variants="JBK-MC33-2016:タイヤ::::110/70R17M/C54H:-::::140/60R17M/C63H:">
+<a href="vtr/"><small>Honda</small><strong>VTR</strong>
+<span>JBK-MC33</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ X-ADV X-ADV xadv" data-variants="2BL-RC95-2019:タイヤ::::120/70R17M/C58H:-::::160/60R15M/C67H:">
+<a href="xadv/"><small>Honda</small><strong>X-ADV</strong>
+<span>2BL-RC95</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ XL750TRANSALP トランザルプ xl750transalp" data-variants="8BL-RD16-2025:タイヤ::::90/90-21M/C54H:-::::150/70R18M/C70H:">
+<a href="xl750transalp/"><small>Honda</small><strong>XL750 TRANSALP</strong>
+<span>8BL-RD16</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ クロスカブ50 crosscub50 crosscub50" data-variants="2BH-AA06-2018:タイヤ::::70/100-14M/C37P:-::::80/100-14M/C49P:">
+<a href="crosscub50/"><small>Honda</small><strong>クロスカブ50</strong>
+<span>2BH-AA06</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ ジョルノ giorno giorno" data-variants="JBH-AF77-2016:タイヤ::::80/100-1046J:-::::80/100-1046J:">
+<a href="giorno/"><small>Honda</small><strong>ジョルノ</strong>
+<span>JBH-AF77</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ スーパーカブC125 supercubc125 supercubc125" data-variants="8BJ-JA71-2026:タイヤ::::70/90-17M/C38P:-::::80/90-17M/C50P:">
+<a href="supercubc125/"><small>Honda</small><strong>スーパーカブ C125</strong>
+<span>8BJ-JA71</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ スーパーカブ50 supercub50 supercub50" data-variants="2BH-AA09-2024:タイヤ::::60/100-17M/C33P:-::::60/100-17M/C33P:">
+<a href="supercub50/"><small>Honda</small><strong>スーパーカブ50</strong>
+<span>2BH-AA09</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ ズーマー zoomer zoomer" data-variants="JBH-AF58-2012:タイヤ::::120/90-1057J:-::::130/90-1061J:">
+<a href="zoomer/"><small>Honda</small><strong>ズーマー</strong>
+<span>JBH-AF58</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ タクト tact tact" data-variants="2BH-AF79-2017:タイヤ::::80/100-1046J:-::::80/100-1046J:">
+<a href="tact/"><small>Honda</small><strong>タクト</strong>
+<span>2BH-AF79</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ トゥデイ today today" data-variants="JBH-AF67-2012:タイヤ::::80/100-1046J:-::::80/100-1046J:">
+<a href="today/"><small>Honda</small><strong>トゥデイ</strong>
+<span>JBH-AF67</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ フォルツァ forza forza" data-variants="8BK-MF17-2024:タイヤ::::120/70-15M/C56P:-::::140/70-14M/C62P:">
+<a href="forza/"><small>Honda</small><strong>フォルツァ</strong>
+<span>8BK-MF17</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ リード125 lead125 lead125" data-variants="8BJ-JK12-2025:タイヤ::::90/90-1244J:-::::100/90-1056J:">
+<a href="lead125/"><small>Honda</small><strong>リード125</strong>
+<span>8BJ-JK12</span><em>タイヤ</em></a></li><li data-make="Honda" data-search="Honda ホンダ ズーマーX zoomerx zoomerx" data-variants="EBJ-JF52-2013:タイヤ::::100/90-1259J:-::::110/90-1264L:">
+<a href="zoomerx/"><small>Honda</small><strong>ズーマーX</strong>
+<span>EBJ-JF52</span><em>タイヤ</em></a></li></ul>
 <div id="empty" hidden>該当する車種がありません。型式の一部でも検索できます。<br><button type="button">条件をクリア</button></div></section>
 <section class="app wrap">
 <div><h2>次の交換時期も、忘れずに。</h2>
 <p>Motoriaで交換日と走行距離を記録すると、次の交換時期が近づいたときに通知が届きます。</p></div>
-<a class="orange" data-play="parts_search_bottom" href="https://play.google.com/store/apps/details?id=com.tetoworks.motoria&amp;referrer=utm_source%3Dmotoria_site%26utm_medium%3Dreferral%26utm_content%3Dparts_search">Google Play で無料ダウンロード</a></section>
+<a class="orange" data-play="parts_search_bottom" href="https://play.google.com/store/apps/details?id=com.tetoworks.motoria&amp;referrer=utm_source%3Dmotoria_site%26utm_medium%3Dreferral%26utm_content%3Dparts_search_bottom">Google Play で無料ダウンロード</a></section>
 </main>
 <footer class="wrap"><a href="../">Motoria トップ</a><a href="https://karubo32.github.io/bike-log-legal/">プライバシーポリシー</a>
 <button id="metrics-settings" hidden>アクセス解析の設定</button></footer>
@@ -140,11 +260,12 @@ if (location.hostname === 'karubo32.github.io') {
   let choice;
   try { choice = localStorage.getItem(key); } catch {}
   function start() {
+    window['ga-disable-' + id] = false;
     window.dataLayer = window.dataLayer || [];
     function gtag() { window.dataLayer.push(arguments); }
     gtag('js', new Date());
     gtag('config', id, {
-      cookie_path: '/motoria/', cookie_prefix: 'motoria',
+      cookie_domain: 'none', cookie_path: '/motoria/', cookie_prefix: 'motoria',
       allow_google_signals: false, allow_ad_personalization_signals: false
     });
     const tag = document.createElement('script');
@@ -172,7 +293,11 @@ if (location.hostname === 'karubo32.github.io') {
       window['ga-disable-' + id] = true;
       for (const cookie of document.cookie.split(';')) {
         const name = cookie.trim().split('=')[0];
-        if (name.startsWith('motoria_ga')) document.cookie = name + '=; Max-Age=0; Path=/motoria/';
+        if (name.startsWith('motoria_ga')) {
+          const expired = name + '=; Max-Age=0; Path=/motoria/';
+          document.cookie = expired;
+          document.cookie = expired + '; Domain=' + location.hostname;
+        }
       }
       if (window.dataLayer) location.reload();
     };

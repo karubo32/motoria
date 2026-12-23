@@ -492,11 +492,12 @@ footer a{color:var(--muted);margin-right:18px}
   let choice;
   try { choice = localStorage.getItem(key); } catch {}
   function start() {
+    window['ga-disable-' + id] = false;
     window.dataLayer = window.dataLayer || [];
     function gtag() { window.dataLayer.push(arguments); }
     gtag('js', new Date());
     gtag('config', id, {
-      cookie_path: '/motoria/', cookie_prefix: 'motoria',
+      cookie_domain: 'none', cookie_path: '/motoria/', cookie_prefix: 'motoria',
       allow_google_signals: false, allow_ad_personalization_signals: false
     });
     const tag = document.createElement('script');
@@ -524,7 +525,11 @@ footer a{color:var(--muted);margin-right:18px}
       window['ga-disable-' + id] = true;
       for (const cookie of document.cookie.split(';')) {
         const name = cookie.trim().split('=')[0];
-        if (name.startsWith('motoria_ga')) document.cookie = name + '=; Max-Age=0; Path=/motoria/';
+        if (name.startsWith('motoria_ga')) {
+          const expired = name + '=; Max-Age=0; Path=/motoria/';
+          document.cookie = expired;
+          document.cookie = expired + '; Domain=' + location.hostname;
+        }
       }
       if (window.dataLayer) location.reload();
     };

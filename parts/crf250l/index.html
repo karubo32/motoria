@@ -22,7 +22,7 @@ if (location.hostname === 'karubo32.github.io') {
 </head>
 <body>
 <header><div class="wrap"><a class="brand" href="../../"><img width="32" height="32" src="../../img/icon.png" alt="">Motoria</a>
-<a href="../../">アプリ紹介</a><a class="orange" href="https://play.google.com/store/apps/details?id=com.tetoworks.motoria&amp;referrer=utm_source%3Dmotoria_site%26utm_medium%3Dreferral%26utm_content%3Dparts_crf250l" data-play="parts_crf250l_header">無料ダウンロード</a></div></header>
+<a href="../../">アプリ紹介</a><a class="orange" href="https://play.google.com/store/apps/details?id=com.tetoworks.motoria&amp;referrer=utm_source%3Dmotoria_site%26utm_medium%3Dreferral%26utm_content%3Dparts_crf250l_header" data-play="parts_crf250l_header">無料ダウンロード</a></div></header>
 <main><div class="hero"><div class="wrap"><a href="../">← 適合パーツ検索</a>
 <h1>CRF250L</h1><p>ホンダ　国内仕様　/　バッテリー・オイルフィルター・チェーン・タイヤ</p></div></div>
 <div class="wrap spec"><form hidden><label for="variant">発表年・型式を選ぶ</label>
@@ -35,7 +35,7 @@ if (location.hostname === 'karubo32.github.io') {
 <section class="app wrap">
 <div><h2>次の交換時期も、忘れずに。</h2>
 <p>Motoriaで交換日と走行距離を記録すると、次の交換時期が近づいたときに通知が届きます。</p></div>
-<a class="orange" data-play="parts_crf250l_bottom" href="https://play.google.com/store/apps/details?id=com.tetoworks.motoria&amp;referrer=utm_source%3Dmotoria_site%26utm_medium%3Dreferral%26utm_content%3Dparts_crf250l">Google Play で無料ダウンロード</a></section>
+<a class="orange" data-play="parts_crf250l_bottom" href="https://play.google.com/store/apps/details?id=com.tetoworks.motoria&amp;referrer=utm_source%3Dmotoria_site%26utm_medium%3Dreferral%26utm_content%3Dparts_crf250l_bottom">Google Play で無料ダウンロード</a></section>
 </main>
 <footer class="wrap"><a href="../../">Motoria トップ</a><a href="https://karubo32.github.io/bike-log-legal/">プライバシーポリシー</a>
 <button id="metrics-settings" hidden>アクセス解析の設定</button></footer>
@@ -55,11 +55,12 @@ if (location.hostname === 'karubo32.github.io') {
   let choice;
   try { choice = localStorage.getItem(key); } catch {}
   function start() {
+    window['ga-disable-' + id] = false;
     window.dataLayer = window.dataLayer || [];
     function gtag() { window.dataLayer.push(arguments); }
     gtag('js', new Date());
     gtag('config', id, {
-      cookie_path: '/motoria/', cookie_prefix: 'motoria',
+      cookie_domain: 'none', cookie_path: '/motoria/', cookie_prefix: 'motoria',
       allow_google_signals: false, allow_ad_personalization_signals: false
     });
     const tag = document.createElement('script');
@@ -87,7 +88,11 @@ if (location.hostname === 'karubo32.github.io') {
       window['ga-disable-' + id] = true;
       for (const cookie of document.cookie.split(';')) {
         const name = cookie.trim().split('=')[0];
-        if (name.startsWith('motoria_ga')) document.cookie = name + '=; Max-Age=0; Path=/motoria/';
+        if (name.startsWith('motoria_ga')) {
+          const expired = name + '=; Max-Age=0; Path=/motoria/';
+          document.cookie = expired;
+          document.cookie = expired + '; Domain=' + location.hostname;
+        }
       }
       if (window.dataLayer) location.reload();
     };
