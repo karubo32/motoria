@@ -10,9 +10,10 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = 'https://karubo32.github.io/motoria/'
+BASE = 'https://motoria.pages.dev/'
 home = (ROOT / 'index.html').read_text(encoding='utf8')
 pages = sys.argv[1:] == ['--pages']
+redirect = home[home.index('<script id="github-pages-redirect">'):].split('</script>', 1)[0] + '</script>'
 output = ROOT
 if pages:
     # Cloudflare Pages の本番ホストを指定。プレビュー固有のURLを正規URLにしない。
@@ -25,6 +26,8 @@ if pages:
     output.mkdir(exist_ok=True)
     home = home.replace(BASE, f'https://{host}/').replace('/motoria/', '/')
     BASE = f'https://{host}/'
+    home = home.replace(redirect, '')
+    home = home.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="google-site-verification" content="qrXvdUyeZKaJaG2irs2mv9xIWCAVjpZVov1bbN1AaXc">')
     (output / 'index.html').write_text(home, encoding='utf8')
     for asset in ['metrics.css', 'parts/parts.css', 'parts/parts.js']:
         (output / asset).parent.mkdir(exist_ok=True)
@@ -67,6 +70,7 @@ def render(slug, title, desc, body):
 <title>{title} | Motoria</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{BASE}{path}">
+{'' if pages else redirect}
 <meta property="og:url" content="{BASE}{path}">
 <meta property="og:title" content="{title} | Motoria">
 <meta property="og:description" content="{desc}">
@@ -98,7 +102,7 @@ TYPES = {'battery':'バッテリー', 'oil_filter':'オイルフィルター', '
          'front':'タイヤ', 'plug':'プラグ'}
 DAYTONA = 'https://www.daytona.co.jp/files/pv/9/webcatalog/'
 # 公式サイトの媒体登録を確認した後にのみ有効化する。
-TAG = 'motoria-22' if not pages or os.getenv('AMAZON_REGISTERED_HOST') == host else ''
+TAG = 'motoria-22' if not pages or (host == 'motoria.pages.dev' and os.getenv('CF_PAGES_BRANCH', 'main') == 'main') else ''
 
 def shopping_links(fields):
     if not TAG:
